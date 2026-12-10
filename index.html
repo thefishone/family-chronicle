@@ -734,34 +734,37 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
     },
     {
       id: "hyman_delott",
-      n: "Hyman Delott",
+      n: "Hyman Dlot (Delott)",
       br: "delott",
       rel: "Sarah's Paternal Great-Grandfather (Jack Delott's father · Maxx's maternal 2x great-grandfather)",
       g: 4, dir: 1, liv: 0, st: "proven",
-      res: "Chicago, Cook County, Illinois",
-      m: [{ s: "Gussie Delott", id: "gussie_delott" }],
-      c: [{ n: "Jack Delott", id: "jack_delott" }],
-      nt: "Father of Jack Delott (and siblings Ben, Sam, Rose Goberstein, Jeanette Cannell); resided in Chicago, Illinois (confirmed by Robert & Sarah Novak, 2026-12-09).",
+      b: "Latvia",
+      res: "Latvia → Chicago, Cook County, Illinois",
+      m: [{ s: "Gussie Dlot (Delott)", id: "gussie_delott" }],
+      c: [{ n: "Jack Delott (born Jake Julius Dlot)", id: "jack_delott" }],
+      nt: "Immigrated from Latvia to Chicago, Illinois under original family surname Dlot (confirmed by Karen Marks Delott, 2026-12-10). Father of Jake Julius Dlot (legally Jack Delott), Sam DeLott, Ben De Lott, Rose Goberstein, and Jeanette Cannell.",
       u: [U_JACK]
     },
     {
       id: "gussie_delott",
-      n: "Gussie Delott",
+      n: "Gussie Dlot (Delott)",
       br: "delott",
       rel: "Sarah's Paternal Great-Grandmother (Jack Delott's mother · Maxx's maternal 2x great-grandmother)",
       g: 4, dir: 1, liv: 0, st: "proven",
-      res: "Chicago, Cook County, Illinois",
-      m: [{ s: "Hyman Delott", id: "hyman_delott" }],
-      c: [{ n: "Jack Delott", id: "jack_delott" }],
-      nt: "Mother of Jack Delott (and siblings Ben, Sam, Rose Goberstein, Jeanette Cannell); resided in Chicago, Illinois (confirmed by Robert & Sarah Novak, 2026-12-09).",
+      b: "Latvia",
+      res: "Latvia → Chicago, Cook County, Illinois",
+      m: [{ s: "Hyman Dlot (Delott)", id: "hyman_delott" }],
+      c: [{ n: "Jack Delott (born Jake Julius Dlot)", id: "jack_delott" }],
+      nt: "Immigrated from Latvia to Chicago, Illinois under original family surname Dlot (confirmed by Karen Marks Delott, 2026-12-10). Mother of Jake Julius Dlot (legally Jack Delott), Sam DeLott, Ben De Lott, Rose Goberstein, and Jeanette Cannell.",
       u: [U_JACK]
     },
     {
       id: "jack_delott",
-      n: "Jack Delott (DeLott / De Lott)",
+      n: "Jack Delott (born Jake Julius Dlot)",
       br: "delott",
       rel: "Sarah's Paternal Grandfather (Michael Delott's father · Maxx's maternal great-grandfather)",
       g: 3, dir: 1, liv: 0, st: "proven",
+      p: [{ n: "Hyman Dlot (Delott)", id: "hyman_delott", r: "father" }, { n: "Gussie Dlot (Delott)", id: "gussie_delott", r: "mother" }],
       m: [{ s: "Marion (Rabin) Delott", id: "marion_rabin_delott" }],
       c: [
         { n: "Harvey Delott" },
@@ -769,22 +772,23 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
         { n: "Ronald Delott" },
         { n: "Gail Delott" }
       ],
-      b: "Unknown · Formerly of Chicago, Illinois (later Buffalo Grove, IL)",
-      d: "Early December 2002 · Buffalo Grove / Chicago area, Illinois (obituary Dec 11, 2002)",
+      b: "May 23, 1913 · Chicago, IL (born Jake Julius Dlot)",
+      d: "December 9, 2002 · Chicago area, Illinois (age 89; obituary Dec 11, 2002)",
       bu: "Shalom Memorial Park, 1700 W. Rand Rd., Arlington Heights, Cook County, Illinois",
-      nt: "Remembered in his Dec 11, 2002 Chicago Sun-Times obituary as 'a gentleman in every sense of the word,' a man of 'great personal integrity and enormous generosity.' Siblings: Benjamin De Lott, Samuel DeLott, Rose Goberstein, and Jeanette Cannell (all deceased).",
+      occ: "Truck parts sales",
+      nt: "Born Jake Julius Dlot to Latvian immigrant parents Hyman & Gussie Dlot. Per Karen (Marks) Delott (2026-12-10), he hated 'Jake' and customers struggled with 'Dlot' when he went into truck parts sales, so he legally changed his name to Jack Delott. Remembered in his 2002 Sun-Times obituary as 'a gentleman in every sense of the word,' of 'great personal integrity and enormous generosity.' Siblings: Benjamin De Lott, Samuel DeLott, Rose Goberstein, and Jeanette Cannell.",
       u: [U_JACK, U_MARION, U_SAM, U_ROSE, U_JEANETTE]
     },
     {
       id: "marion_rabin_delott",
-      n: "Marion (Rabin) Delott",
+      n: "Marion (Rabin) DeLott / Delott",
       b: "Feb 28, 1917 · Chicago, IL",
       br: "delott",
       rel: "Sarah's Paternal Grandmother (Michael Delott's mother · Maxx's maternal great-grandmother)",
       g: 3, dir: 1, liv: 0, st: "proven",
       p: [
-        { n: "Joseph Rabin (Likely)", id: "joseph_rabin", r: "likely father" },
-        { n: "Rae Rabin (Likely)", id: "rae_rabin", r: "likely mother" }
+        { n: "Joseph Rabin", id: "joseph_rabin", r: "father" },
+        { n: "Rae Rabin", id: "rae_rabin", r: "mother" }
       ],
       m: [{ s: "Jack Delott", id: "jack_delott" }],
       c: [
@@ -1099,7 +1103,7 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
     {
       id: "disc_14_delott",
       t: "Delott vs. DeLott vs. De Lott Surname Spelling Variants (Chicago Sibling Set)",
-      r: "RESOLVED (proven): Jack's Dec 11, 2002 Sun-Times obituary spells his name 'Jack Delott' but spells his brothers 'Benjamin De Lott' and 'Samuel De Lott'; Sam's May 21, 2002 obituary uses 'DeLott'; Marion (2001), Rose (2001), and Jeanette (2006) use 'Delott'. All three variants belong to the exact same Chicago sibling set. Future census searches for Gen 4 parents should query all three spellings.",
+      r: "SOLVED BY KAREN (MARKS) DELOTT (2026-12-10): The original family surname from Latvia was DLOT. Jack was born Jake Julius Dlot; he hated 'Jake' and customers had a hard time with 'Dlot' when he went into truck parts sales, so he legally changed his name to Jack Delott (adding the 'E'). His wife Marion (Rabin) Delott later capitalized the 'L' (DeLott) to give it a French/aristocratic flair rather than Russian/Eastern European Jewish roots — a styling granddaughter Sarah (DeLott) Novak still uses today!",
       u: [U_JACK, U_SAM, U_ROSE, U_JEANETTE]
     },
     {
@@ -1116,7 +1120,7 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       p: "Hyman & Gussie Delott / Joseph & Rae Rabin (Chicago & Skokie, IL)",
       br: "delott",
       w: "Parents, European birth towns, and Gussie's & Rae's maiden surnames",
-      r: "Free FamilySearch 'Illinois, Cook County, Birth Certificates, 1871–1949' using newly proven birthdates: Sam Delott (Dec 23, 1910), Jack Delott (May 23, 1913), Ben Delott (Mar 22, 1915), and Marion Rabin (Feb 28, 1917) — plus verify unmerged SSDI candidate Goldie Delott (Aug 3, 1886 – Feb 1967, Chicago)."
+      r: "BREAKTHROUGH KEY from Karen Delott: Original Latvian surname was DLOT and Jack's birth name was Jake Julius Dlot! Search Cook County Birth Certificates (1871–1949), 1920–1940 US Censuses, and passenger manifests under DLOT / DLOTT (Hyman & Gussie Dlot from Latvia; Sam Dec 23, 1910; Jake Julius May 23, 1913; Ben Mar 22, 1915) plus Marion Rabin (Feb 28, 1917)."
     },
     {
       pr: "P1",
@@ -3650,31 +3654,31 @@ function syncStats() {
         },
         {
           id: "hyman_delott",
-          row: 2, x: 7320, w: 146,
-          name: "Hyman Delott",
-          sub: "Chicago, IL",
+          row: 2, x: 7320, w: 170,
+          name: "Hyman Dlot (Delott)",
+          sub: "Latvia → Chicago, IL",
           status: "proven", branch: "delott",
           rel: "Gen +4 · Maternal 2x Great-Grandfather of Maxx (Jack Delott's Father)",
-          detail: "Father of Jack Delott (and siblings Ben, Sam, Rose Goberstein & Jeanette Cannell); married Gussie Delott; resided in Chicago, IL.",
-          sourceLabel: "Family Confirmation (Robert & Sarah Novak, 2026-12-09)",
+          detail: "Immigrated from Latvia to Chicago, IL under surname Dlot; married Gussie Dlot; parents of Jake Julius Dlot (legally Jack Delott) & 4 siblings.",
+          sourceLabel: "Karen (Marks) Delott Family History (2026-12-10)",
           sourceUrl: "https://legacy.suntimes.com/us/obituaries/chicagosuntimes/name/jack-delott-obituary?id=30187107",
-          search: "Hyman Delott Gussie Chicago Jack"
+          search: "Hyman Dlot Delott Gussie Latvia Chicago Jack Jake"
         },
         {
           id: "gussie_delott",
-          row: 2, x: 7490, w: 146,
-          name: "Gussie Delott",
-          sub: "Chicago, IL",
+          row: 2, x: 7514, w: 170,
+          name: "Gussie Dlot (Delott)",
+          sub: "Latvia → Chicago, IL",
           status: "proven", branch: "delott",
           rel: "Gen +4 · Maternal 2x Great-Grandmother of Maxx (Jack Delott's Mother)",
-          detail: "Mother of Jack Delott (and siblings Ben, Sam, Rose Goberstein & Jeanette Cannell); married Hyman Delott; resided in Chicago, IL.",
-          sourceLabel: "Family Confirmation (Robert & Sarah Novak, 2026-12-09)",
+          detail: "Immigrated from Latvia to Chicago, IL under surname Dlot; married Hyman Dlot; parents of Jake Julius Dlot (legally Jack Delott) & 4 siblings.",
+          sourceLabel: "Karen (Marks) Delott Family History (2026-12-10)",
           sourceUrl: "https://legacy.suntimes.com/us/obituaries/chicagosuntimes/name/jack-delott-obituary?id=30187107",
-          search: "Gussie Delott Hyman Chicago Jack"
+          search: "Gussie Dlot Delott Hyman Latvia Chicago Jack Jake"
         },
         {
           id: "joseph_rabin",
-          row: 2, x: 7660, w: 142,
+          row: 2, x: 7708, w: 142,
           name: "Joseph Rabin",
           sub: "Skokie, IL",
           status: "proven", branch: "delott",
@@ -3686,7 +3690,7 @@ function syncStats() {
         },
         {
           id: "rae_rabin",
-          row: 2, x: 7830, w: 142,
+          row: 2, x: 7878, w: 142,
           name: "Rae Rabin",
           sub: "Skokie, IL",
           status: "proven", branch: "delott",
@@ -3698,7 +3702,7 @@ function syncStats() {
         },
         {
           id: "howard_marks",
-          row: 2, x: 8000, w: 178,
+          row: 2, x: 8048, w: 178,
           name: "Howard Marks",
           sub: "Marquette, MI · 1942",
           status: "proven", branch: "marks",
@@ -3710,7 +3714,7 @@ function syncStats() {
         },
         {
           id: "margaret_martinson_marks",
-          row: 2, x: 8204, w: 234,
+          row: 2, x: 8252, w: 234,
           name: "Margaret (Martinson) Marks",
           sub: "Marquette, MI",
           status: "proven", branch: "marks",
@@ -3722,7 +3726,7 @@ function syncStats() {
         },
         {
           id: "charles_steele",
-          row: 2, x: 8464, w: 206,
+          row: 2, x: 8512, w: 206,
           name: "Charles M. Steele",
           sub: "1878–1943 · Negaunee, MI",
           status: "proven", branch: "marks",
@@ -3734,7 +3738,7 @@ function syncStats() {
         },
         {
           id: "maude_lee_steele",
-          row: 2, x: 8696, w: 206,
+          row: 2, x: 8744, w: 206,
           name: "Maude (Lee) Steele",
           sub: "1882–1972 · Negaunee, MI",
           status: "proven", branch: "marks",
@@ -3801,10 +3805,10 @@ function syncStats() {
           sub: "1913–2002 · Chicago, IL",
           status: "proven", branch: "delott",
           rel: "Gen +3 · Maternal Great-Grandfather of Maxx (Sarah's Grandfather)",
-          detail: "Chicago, IL (buried Shalom Memorial Park, Arlington Heights, IL). Siblings: Ben De Lott, Sam DeLott (d. 2002), Rose Goberstein (d. 2001), Jeanette Cannell (d. 2006).",
+          detail: "Born Jake Julius Dlot (Chicago, IL; buried Shalom Memorial Park). Truck parts sales; legally changed name to Jack Delott. Siblings: Ben, Sam, Rose Goberstein & Jeanette Cannell.",
           sourceLabel: "Chicago Sun-Times (Dec 11, 2002)",
           sourceUrl: "https://legacy.suntimes.com/us/obituaries/chicagosuntimes/name/jack-delott-obituary?id=30187107",
-          search: "Jack Delott DeLott Ben Sam Rose Goberstein Jeanette Cannell"
+          search: "Jack Delott DeLott Jake Julius Dlot Latvia truck parts Ben Sam Rose Goberstein Jeanette Cannell"
         },
         {
           id: "marion_rabin_delott",
@@ -3813,7 +3817,7 @@ function syncStats() {
           sub: "1917–2001 · Chicago, IL",
           status: "proven", branch: "delott",
           rel: "Gen +3 · Maternal Great-Grandmother of Maxx (Sarah's Grandmother)",
-          detail: "Chicago, IL (buried Shalom Memorial Park, Sec. 3, Arlington Heights, IL). Proven sister of Florence (Rabin) Abrams (~1917–2014).",
+          detail: "Chicago, IL (buried Shalom Memorial Park, Sec. 3). Capitalized the L in 'DeLott' for French/aristocratic flair (per Karen Delott). Sisters: Florence Abrams & Sylvia Cogan.",
           sourceLabel: "Chicago Tribune (Apr 5, 2001)",
           sourceUrl: "https://www.legacy.com/us/obituaries/chicagotribune/name/marion-delott-obituary?id=2285392",
           search: "Marion Rabin Delott Florence Abrams Shalom"
@@ -4173,7 +4177,7 @@ function syncStats() {
         {
           id: "sarah_novak",
           row: 5, x: 7318, w: 186,
-          name: "Sarah (Delott) Novak",
+          name: "Sarah (DeLott) Novak",
           sub: "Maxx's Mom · Rob's Wife",
           status: "proven", branch: "delott",
           rel: "Gen +1 · Mother of Maxx (Wife of Robert \"Rob\" Novak)",
