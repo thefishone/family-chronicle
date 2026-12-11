@@ -652,7 +652,9 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       br: "delott",
       rel: "Father-in-law (Sarah's father · Maxx's maternal grandfather)",
       g: 2, dir: 1, liv: 1, st: "proven",
-      res: "Libertyville, Lake County, Illinois",
+      b: "Chicago / Lincolnwood, Illinois",
+      res: "Chicago / Lincolnwood, IL (grew up) → Libertyville, IL (current)",
+      nt: "Born and grew up in Chicago (suburb Lincolnwood), Illinois; currently lives in Libertyville, Illinois (confirmed by Karen Marks Delott, 2026-12-11).",
       p: [
         { n: "Jack Delott", id: "jack_delott", r: "father" },
         { n: "Marion (Rabin) Delott", id: "marion_rabin_delott", r: "mother" }
@@ -671,7 +673,9 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       br: "marks",
       rel: "Mother-in-law (Sarah's mother · Maxx's maternal grandmother)",
       g: 2, dir: 1, liv: 1, st: "proven",
-      res: "Libertyville, Lake County, Illinois",
+      b: "Marquette, Michigan",
+      res: "Marquette, MI (born) → Madison, WI (grew up) → Libertyville, IL (current)",
+      nt: "Born in Marquette, Michigan; grew up in Madison, Wisconsin; currently lives in Libertyville, Illinois (confirmed by Karen Marks Delott, 2026-12-11).",
       p: [
         { n: "Alan Marks", id: "alan_marks", r: "father" },
         { n: "Lydia (Steele) Marks", id: "lydia_steele_marks", r: "mother" }
@@ -797,7 +801,6 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
         { n: "Ronald Delott" },
         { n: "Gail Delott" }
       ],
-      b: "Unknown · Formerly of Chicago, Illinois",
       d: "Early April 2001 · Buffalo Grove / Chicago area, Illinois (obituary Apr 5, 2001)",
       bu: "Shalom Memorial Park (Section 3), Arlington Heights, Cook County, Illinois (graveside Apr 6, 2001)",
       nt: "Born Marion Rabin, formerly of Chicago and later Buffalo Grove. Her Apr 5, 2001 Chicago Tribune obituary names husband Jack, children Harvey, Michael (Karen), Ronald, and Gail, grandchildren Sarah (Rob) Novak, Rebecca Delott, and Joshua Delott, and sisters Florence Abrams and Sylvia Cogan.",
@@ -2422,7 +2425,7 @@ const MAP_LOCATIONS = {
     highlight: "1951–2023 · Karen (Marks) Delott's Side",
     ancestors: ["Alan Marks", "Lydia (Steele) Marks", "Richard Alan ('Rick') Marks (1951–2023)", "Karen (Marks) Delott"],
     facts: [
-      "Alan Marks and Lydia (Steele) Marks raised their family in Madison, Dane County, Wisconsin.",
+      "Alan Marks and Lydia (Steele) Marks raised Karen (born in Marquette, MI) and Rick in Madison, Dane County, Wisconsin.",
       "Son Richard Alan ('Rick') Marks (Aug 7, 1951 – Sept 14, 2023) graduated from Madison's LaFollette High School (1969), earned a UW–Eau Claire geology/geography degree, worked 35+ years for Walgreens, and served as Four Lakes Council Boy Scouts Geography Advisor.",
       "Rick's September 2023 Gunderson Funeral Home obituary proves sister Karen (Michael) Delott's maiden name and parents."
     ],
@@ -2441,7 +2444,7 @@ const MAP_LOCATIONS = {
     ancestors: ["Jack Delott (d. Dec 2002)", "Marion (Rabin) Delott (d. Apr 2001)", "Rose (Delott) Goberstein (d. May 2001)", "Michael & Karen (Marks) Delott"],
     facts: [
       "Jack and Marion (Rabin) Delott moved northward from Chicago to Buffalo Grove and are interred at Shalom Memorial Park in Arlington Heights alongside Jack's sister Rose (Delott) Goberstein.",
-      "Michael and Karen (Marks) Delott made their home in Libertyville, Lake County, Illinois.",
+      "Michael (born & raised in Chicago / Lincolnwood) and Karen (born in Marquette, MI; raised in Madison, WI) currently make their home in Libertyville, Lake County, Illinois.",
       "Both Marion's (2001) and Jack's (2002) obituaries name grandchildren Sarah (Rob/Robert) Novak, Rebecca Delott, and Joshua Delott."
     ],
     sources: [
@@ -3534,7 +3537,7 @@ function syncStats() {
           id: "samuel_h_steele_sr",
           row: 1, x: 8164, w: 216,
           name: "Samuel H. Steele Sr.",
-          sub: "1825–1900 · Scotland / CW",
+          sub: "1825–1900 · Civil War · MI",
           status: "proven", branch: "marks",
           rel: "Gen +5 · Maternal 3x Great-Grandfather of Maxx (Charles M. Steele's Father)",
           detail: "b. Feb 6, 1825 Glasgow, Scotland; Pvt., Co. F, 15th MI Inf. (Civil War, 1864–65); carpenter in Ishpeming & Negaunee; d. Apr 4, 1900 (Negaunee Cem. Lot 29).",
@@ -3922,27 +3925,27 @@ function syncStats() {
         },
         {
           id: "michael_delott",
-          row: 4, x: 7398, w: 142,
+          row: 4, x: 7346, w: 194,
           name: "Michael Delott",
-          sub: "Libertyville, IL",
+          sub: "Lincolnwood / Chicago, IL",
           status: "proven", branch: "delott",
           rel: "Gen +2 · Maternal Grandfather of Maxx (Sarah's Father)",
-          detail: "Living; resides in Libertyville, IL with wife Karen (Marks) Delott. Son of Jack & Marion (Rabin) Delott; father of Sarah, Rebecca & Joshua.",
-          sourceLabel: "Robert Novak & Jack/Marion Delott Obits",
+          detail: "Living; born & grew up in Chicago / Lincolnwood, IL (currently Libertyville, IL). Son of Jack & Marion (Rabin) Delott; married Karen (Marks) Delott; father of Sarah, Rebecca & Joshua.",
+          sourceLabel: "Karen (Marks) Delott & Jack/Marion Delott Obits",
           sourceUrl: "https://legacy.suntimes.com/us/obituaries/chicagosuntimes/name/jack-delott-obituary?id=30187107",
-          search: "Michael Delott Libertyville Sarah Rebecca Joshua"
+          search: "Michael Delott Chicago Lincolnwood Libertyville Sarah Rebecca Joshua"
         },
         {
           id: "karen_marks_delott",
-          row: 4, x: 7568, w: 186,
+          row: 4, x: 7568, w: 210,
           name: "Karen (Marks) Delott",
-          sub: "Libertyville, IL",
+          sub: "Marquette, MI → Madison, WI",
           status: "proven", branch: "marks",
           rel: "Gen +2 · Maternal Grandmother of Maxx (Sarah's Mother)",
-          detail: "Living; resides in Libertyville, IL with husband Michael Delott. Daughter of Alan & Lydia (Steele) Marks; sister of Richard \"Rick\" Marks.",
-          sourceLabel: "Robert Novak & Rick Marks Obit (2023)",
+          detail: "Living; born in Marquette, MI, grew up in Madison, WI (currently Libertyville, IL). Daughter of Alan & Lydia (Steele) Marks; sister of Richard 'Rick' Marks (1951–2023); married Michael Delott.",
+          sourceLabel: "Karen (Marks) Delott & Rick Marks Obit (Sep 2023)",
           sourceUrl: "https://www.gundersonfh.com/obituaries/35158/richard-marks",
-          search: "Karen Marks Delott Libertyville"
+          search: "Karen Marks Delott Marquette Madison Libertyville Sarah Rebecca Joshua"
         },
         {
           id: "richard_alan_marks",
