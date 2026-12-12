@@ -777,7 +777,8 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
         { n: "Gail Delott" }
       ],
       b: "May 23, 1913 · Chicago, IL (born Jake Julius Dlot)",
-      d: "December 9, 2002 · Chicago area, Illinois (age 89; obituary Dec 11, 2002)",
+      res: "Chicago → Lincolnwood → Chicago, IL → Orlando, FL",
+      d: "December 9, 2002 (age 89; obituary Dec 11, 2002; funeral via Buffalo Grove Chapel)",
       bu: "Shalom Memorial Park, 1700 W. Rand Rd., Arlington Heights, Cook County, Illinois",
       occ: "Truck parts sales",
       nt: "Born Jake Julius Dlot to Latvian immigrant parents Hyman & Gussie Dlot. Per Karen (Marks) Delott (2026-12-10), he hated 'Jake' and customers struggled with 'Dlot' when he went into truck parts sales, so he legally changed his name to Jack Delott. Remembered in his 2002 Sun-Times obituary as 'a gentleman in every sense of the word,' of 'great personal integrity and enormous generosity.' Siblings: Benjamin De Lott, Samuel DeLott, Rose Goberstein, and Jeanette Cannell.",
@@ -1039,9 +1040,9 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
     {
       d: "2001-04-05",
       p: "Chicago Tribune (via Legacy.com)",
-      h: "Marion Delott (nee Rabin) Obituary — Buffalo Grove / Chicago",
+      h: "Marion Delott (nee Rabin) Obituary — Chicago / Shalom Memorial Park",
       b: ["delott"],
-      s: "Death notice for Marion Delott, nee Rabin, formerly of Chicago (Buffalo Grove dateline), wife of Jack; mother of Harvey, Michael (Karen), Ronald, and Gail; grandmother of Sarah (Rob) Novak, Rebecca Delott, Joshua Delott, and four cousins; sister of Florence Abrams and Sylvia Cogan. Graveside service Apr 6 at Shalom Memorial Park (Section 3), Arlington Heights.",
+      s: "Death notice for Marion Delott, nee Rabin (lived in Chicago, Lincolnwood & Orlando, FL; Buffalo Grove chapel notice), wife of Jack; mother of Harvey, Michael (Karen), Ronald, and Gail; grandmother of Sarah (Rob) Novak, Rebecca Delott, Joshua Delott, and four cousins; sister of Florence Abrams and Sylvia Cogan. Graveside service Apr 6 at Shalom Memorial Park (Section 3), Arlington Heights.",
       c: "proven",
       u: U_MARION
     },
@@ -1066,9 +1067,9 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
     {
       d: "2002-12-11",
       p: "Chicago Sun-Times (via Legacy.com)",
-      h: "Jack Delott Obituary — Buffalo Grove / Shalom Memorial Park",
+      h: "Jack Delott Obituary — Chicago / Shalom Memorial Park",
       b: ["delott"],
-      s: "Death notice for Jack Delott of Buffalo Grove, husband of the late Marion (nee Rabin); father of Harvey, Michael (Karen), Ronald, and Gail; grandfather of Sarah (Robert) Novak, Rebecca Delott, Joshua Delott, and four cousins; brother of Jeanette Cannell and the late Benjamin De Lott, Samuel De Lott, and Rose Goberstein. Interment at Shalom Memorial Park.",
+      s: "Death notice for Jack Delott (lived in Chicago, Lincolnwood & Orlando, FL; funeral at Chicago Jewish Funerals Buffalo Grove Chapel), husband of the late Marion (nee Rabin); father of Harvey, Michael (Karen), Ronald, and Gail; grandfather of Sarah (Robert) Novak, Rebecca Delott, Joshua Delott, and four cousins; brother of Jeanette Cannell and the late Benjamin De Lott, Samuel De Lott, and Rose Goberstein. Interment at Shalom Memorial Park.",
       c: "proven",
       u: U_JACK
     },
@@ -1226,7 +1227,9 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       c: [
         { n: "Howard Marks", id: "howard_marks" },
         { n: "Harry Marks", id: "harry_marks_duluth" },
-        { n: "Mrs. Matt Lahti (née Marks)", id: "mrs_matt_lahti_marks" }
+        { n: "Mrs. Matt Lahti (née Marks)", id: "mrs_matt_lahti_marks" },
+        { n: "Neil Marks", id: "neil_marks_michigamme" },
+        { n: "Unnamed Brother (d. childhood fire)", id: "unnamed_brother_howard_marks" }
       ],
       nt: "Husband of Maria Marks of Michigamme, Marquette County, MI (recorded as 'Mrs. H. Marks of Michigamme' in Ironwood Daily Globe, Jul 22, 1936, p. 8). Full given name unknown; Maria lived independently / widowed by 1938–1944.",
       u: [U_IDG_1936, U_IDG_1942]
@@ -1242,7 +1245,9 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       c: [
         { n: "Howard Marks", id: "howard_marks" },
         { n: "Harry Marks", id: "harry_marks_duluth" },
-        { n: "Mrs. Matt Lahti (née Marks)", id: "mrs_matt_lahti_marks" }
+        { n: "Mrs. Matt Lahti (née Marks)", id: "mrs_matt_lahti_marks" },
+        { n: "Neil Marks", id: "neil_marks_michigamme" },
+        { n: "Unnamed Brother (d. childhood fire)", id: "unnamed_brother_howard_marks" }
       ],
       nt: "Resident of Michigamme, Marquette County, MI (active in Ironwood Daily Globe 1936–1944). Spent winters with son Harry Marks in Duluth, MN and extended visits with daughter Mrs. Matt Lahti in Kenton, MI and son Howard Marks in Marquette, MI.",
       u: [U_IDG_1942, U_IDG_1936, U_IDG_1938_NOV, U_IDG_1944]
@@ -1276,6 +1281,37 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       c: [{ n: "Alger M. Lahti (Marquette, MI)" }],
       nt: "Proven daughter of H. & Maria Marks of Michigamme and sister of Howard Marks and Harry Marks (Ironwood Daily Globe, Jul 22, 1936; Feb 7, 1942; Aug 22, 1946). First name unconfirmed in indexed clippings; mother of Alger M. Lahti of Marquette, MI.",
       u: [U_IDG_1942, U_IDG_1936, U_IDG_1946]
+    },
+    {
+      id: "neil_marks_michigamme",
+      n: "Neil Marks",
+      br: "marks",
+      rel: "Sarah's Maternal Great-Great-Uncle (Howard Marks's brother · son of H. & Maria Marks)",
+      g: 4, dir: 0, liv: 0, st: "proven",
+      occ: "Sub-pro / semi-pro baseball player (Upper Michigan)",
+      res: "Upper Peninsula, Michigan (Michigamme / Marquette area)",
+      d: "Died in his early 20s (from a goiter)",
+      p: [
+        { n: "H. Marks", id: "h_marks_michigamme", r: "father" },
+        { n: "Maria Marks", id: "maria_marks_michigamme", r: "mother" }
+      ],
+      nt: "Brother of Howard Marks (and Harry Marks, Mrs. Matt Lahti, and an unnamed brother who died in a childhood fire). Per Karen (Marks) Delott (2026-12-12), Neil was a good baseball player who played on a sub-pro team in Upper Michigan and died in his early 20s from a goiter.",
+      u: []
+    },
+    {
+      id: "unnamed_brother_howard_marks",
+      n: "Unnamed Brother of Howard Marks (d. childhood fire)",
+      br: "marks",
+      rel: "Sarah's Maternal Great-Great-Uncle (Howard Marks's brother · son of H. & Maria Marks)",
+      g: 4, dir: 0, liv: 0, st: "proven",
+      res: "Upper Peninsula, Michigan (Michigamme / Marquette area)",
+      d: "Died in a fire as a child (given name not yet recovered)",
+      p: [
+        { n: "H. Marks", id: "h_marks_michigamme", r: "father" },
+        { n: "Maria Marks", id: "maria_marks_michigamme", r: "mother" }
+      ],
+      nt: "Brother of Howard Marks (son of H. & Maria Marks) who died tragically in a fire as a child; given name unrecalled per Karen (Marks) Delott (2026-12-12).",
+      u: []
     },
     {
       id: "samuel_h_steele_sr",
@@ -2164,16 +2200,16 @@ const PROVEN_STORIES = [
     era: "20th Century–Present · Chicago, Madison & Libertyville → Cedar Rapids",
     branch: "Delott & Marks Lines",
     title: "From Chicago & Madison to Cedar Rapids: The Delott & Marks Heritage",
-    subtitle: "Jack & Marion (Rabin) Delott of Chicago/Buffalo Grove, Alan & Lydia (Steele) Marks of Madison, and Michael & Karen Delott of Libertyville",
+    subtitle: "Jack (born Jake Julius Dlot) & Marion (Rabin) Delott of Chicago, Lincolnwood & Orlando, Alan & Lydia Marks of Madison, and Michael & Karen Delott",
     quote: "“A gentleman in every sense of the word, Jack was a man of great personal integrity and enormous generosity throughout his lifetime. He earned the loving respect of all who knew him.” — Chicago Sun-Times, Dec. 11, 2002",
     facts: [
-      { label: "Chicago & N. Suburbs", value: "Jack (d. Dec 2002) & Marion (Rabin) Delott (d. Apr 2001)" },
+      { label: "Latvia → Chicago → FL", value: "Jack (1913–2002) & Marion (1917–2001) Delott" },
       { label: "Burial Anchors", value: "Shalom Memorial Park (Arlington Heights) & Westlawn" },
       { label: "Madison, WI Roots", value: "Alan & Lydia (Steele) Marks · Rick Marks (1951–2023)" },
       { label: "Libertyville → Cedar Rapids", value: "Michael & Karen Delott → Sarah (Delott) Novak & Maxx" }
     ],
     paragraphs: [
-      "Sarah (Delott) Novak's paternal ancestry—the Delott (also spelled DeLott / De Lott) and Rabin families—was rooted in Chicago's Jewish community before moving northward into Chicago's northern suburbs. Her grandparents Jack Delott (d. December 2002) and Marion (Rabin) Delott (d. April 2001) were remembered as “formerly of Chicago” before making their home in Buffalo Grove, Illinois, and both were laid to rest at Shalom Memorial Park in Arlington Heights. Jack's four siblings—Benjamin (“Ben”) De Lott, Samuel (“Sam”) DeLott (d. May 2002, interred at Chicago's historic Westlawn Cemetery), Rose (Delott) Goberstein (d. May 2001, also buried at Shalom Memorial Park), and Jeanette (Delott) Cannell (d. March 2006, Chicago)—likewise anchored the family across Chicago and its northern suburbs.",
+      "Sarah (DeLott) Novak's paternal ancestry—originally the Latvian surname Dlot—was rooted in Chicago's Jewish community. Her grandfather Jack Delott (May 23, 1913 – December 9, 2002), born Jake Julius Dlot to Latvian immigrants Hyman and Gussie Dlot, legally changed his name to Jack Delott when entering truck parts sales. He and his wife Marion (Rabin) Delott (February 28, 1917 – April 2, 2001)—who capitalized the L in DeLott for French flair—lived in Chicago, then the suburb of Lincolnwood, then Chicago again, and finally Orlando, Florida, before both were laid to rest at Shalom Memorial Park in Arlington Heights alongside Jack's sister Rose (Delott) Goberstein (d. May 2001), while Jack's brother Samuel (“Sam”) DeLott (1910–2002) rests at Chicago's Westlawn Cemetery.",
       "On Sarah's maternal side, her mother Karen (Marks) Delott's parents, Alan Marks and Lydia (Steele) Marks, raised their family in Madison, Wisconsin. Karen's brother Richard Alan (“Rick”) Marks was born in Madison on August 7, 1951, graduated from LaFollette High School in 1969, earned a geology and physical geography degree from the University of Wisconsin–Eau Claire, worked more than 35 years as a Return Drug Specialist for Walgreens, and mentored youth as a Little League coach, Scout Leader, and Geography Advisor for the Four Lakes Council of Boy Scouts before his passing on September 14, 2023.",
       "Michael and Karen (Marks) Delott made their home in Libertyville, Illinois, raising their three children—Sarah, Rebecca, and Joshua—all lovingly named in both Marion's April 2001 Chicago Tribune obituary and Jack's December 2002 Chicago Sun-Times obituary. When Sarah (Delott) Novak married Robert (“Rob”) Novak, their union joined the Chicago and Madison Delott–Marks heritage with the Cedar Rapids Novak–Molumby–Townsend chronicle for their son Maxx."
     ],
@@ -2443,7 +2479,7 @@ const MAP_LOCATIONS = {
     highlight: "Late 20th Century–Present",
     ancestors: ["Jack Delott (d. Dec 2002)", "Marion (Rabin) Delott (d. Apr 2001)", "Rose (Delott) Goberstein (d. May 2001)", "Michael & Karen (Marks) Delott"],
     facts: [
-      "Jack and Marion (Rabin) Delott moved northward from Chicago to Buffalo Grove and are interred at Shalom Memorial Park in Arlington Heights alongside Jack's sister Rose (Delott) Goberstein.",
+      "Jack and Marion (Rabin) Delott lived in Chicago, Lincolnwood, Chicago again, and finally Orlando, Florida (never Buffalo Grove—the obituary dateline came from Chicago Jewish Funerals' Buffalo Grove Chapel); both are interred at Shalom Memorial Park in Arlington Heights alongside Jack's sister Rose (Delott) Goberstein.",
       "Michael (born & raised in Chicago / Lincolnwood) and Karen (born in Marquette, MI; raised in Madison, WI) currently make their home in Libertyville, Lake County, Illinois.",
       "Both Marion's (2001) and Jack's (2002) obituaries name grandchildren Sarah (Rob/Robert) Novak, Rebecca Delott, and Joshua Delott."
     ],
@@ -2512,7 +2548,7 @@ const MAP_LOCATIONS = {
       "Margaret (Martinson) Marks (Marquette)",
       "H. Marks (Michigamme, MI)",
       "Maria Marks (Michigamme, 1936–1944)",
-      "Harry Marks (Duluth) & Mrs. Matt Lahti (Kenton)"
+      "Harry Marks (Duluth), Mrs. Matt Lahti (Kenton), Neil Marks (U.P. sub-pro baseball, d. early 20s) & unnamed brother (d. childhood fire)"
     ],
     facts: [
       "1936–1944: H. Marks and Maria Marks were rooted in Michigamme, Marquette County ('Mrs. H. Marks of Michigamme', Ironwood Daily Globe, Jul 22, 1936).",
@@ -2659,7 +2695,7 @@ const SARAH_IDS = new Set([
   "alan_marks", "lydia_steele_marks", "howard_marks", "margaret_martinson_marks", "charles_steele", "maude_lee_steele",
   "christopher_marks", "alexander_marks",
   "joseph_rabin", "rae_rabin",
-  "h_marks_michigamme", "maria_marks_michigamme", "harry_marks_duluth", "mrs_matt_lahti_marks",
+  "h_marks_michigamme", "maria_marks_michigamme", "harry_marks_duluth", "mrs_matt_lahti_marks", "neil_marks_michigamme", "unnamed_brother_howard_marks",
   "samuel_h_steele_sr", "isabella_cummins_steele", "lydia_e_steele", "samuel_h_steele_jr",
   "henry_a_lee_ley", "mary_teal_mall_lee",
   "anton_ley_lee", "mary_a_ley_lee", "george_mall_sr", "nancy_mall",
@@ -3808,7 +3844,7 @@ function syncStats() {
           sub: "1913–2002 · Chicago, IL",
           status: "proven", branch: "delott",
           rel: "Gen +3 · Maternal Great-Grandfather of Maxx (Sarah's Grandfather)",
-          detail: "Born Jake Julius Dlot (Chicago, IL; buried Shalom Memorial Park). Truck parts sales; legally changed name to Jack Delott. Siblings: Ben, Sam, Rose Goberstein & Jeanette Cannell.",
+          detail: "Born Jake Julius Dlot (lived Chicago → Lincolnwood → Chicago → Orlando, FL; buried Shalom Memorial Park). Truck parts sales; legally changed name to Jack Delott. Siblings: Ben, Sam, Rose & Jeanette.",
           sourceLabel: "Chicago Sun-Times (Dec 11, 2002)",
           sourceUrl: "https://legacy.suntimes.com/us/obituaries/chicagosuntimes/name/jack-delott-obituary?id=30187107",
           search: "Jack Delott DeLott Jake Julius Dlot Latvia truck parts Ben Sam Rose Goberstein Jeanette Cannell"
@@ -3820,7 +3856,7 @@ function syncStats() {
           sub: "1917–2001 · Chicago, IL",
           status: "proven", branch: "delott",
           rel: "Gen +3 · Maternal Great-Grandmother of Maxx (Sarah's Grandmother)",
-          detail: "Chicago, IL (buried Shalom Memorial Park, Sec. 3). Capitalized the L in 'DeLott' for French/aristocratic flair (per Karen Delott). Sisters: Florence Abrams & Sylvia Cogan.",
+          detail: "Lived Chicago → Lincolnwood → Chicago → Orlando, FL (buried Shalom Memorial Park, Sec. 3). Capitalized the L in 'DeLott' for French flair (per Karen Delott). Sisters: Florence Abrams & Sylvia Cogan.",
           sourceLabel: "Chicago Tribune (Apr 5, 2001)",
           sourceUrl: "https://www.legacy.com/us/obituaries/chicagotribune/name/marion-delott-obituary?id=2285392",
           search: "Marion Rabin Delott Florence Abrams Shalom"
