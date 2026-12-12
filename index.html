@@ -333,7 +333,7 @@
                   <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 min-w-0">
                     <span id="mt-insp-name" class="font-bold text-[var(--foreground)] truncate">Maxxwell (&quot;Maxx&quot;) Novak</span>
                     <span id="mt-insp-badge" class="inline-flex items-center px-1.5 py-0.5 rounded text-xs font-semibold border border-[var(--success)] text-[var(--success)]">Proven</span>
-                    <span id="mt-insp-rel" class="text-[var(--muted-foreground)] truncate">Gen 0 &middot; Focal Person (Son of Robert &quot;Rob&quot; Novak &amp; Sarah [Delott] Novak)</span>
+                    <span id="mt-insp-rel" class="text-[var(--muted-foreground)] truncate">Gen 0 &middot; Focal Person (Son of Robert &quot;Rob&quot; Novak &amp; Sarah [DeLott] Novak)</span>
                   </div>
                   <button id="mt-open-dossier-btn" type="button"
                     class="lg:hidden shrink-0 px-2.5 py-1 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold text-xs cursor-pointer">
@@ -615,6 +615,9 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
   const U_LANSE_1919_FEB = "https://newspaperarchive.com/the-lanse-sentinel-feb-07-1919-p-5/";
   const U_LANSE_1919_MAY = "https://newspaperarchive.com/the-lanse-sentinel-may-30-1919-p-5/";
   const U_IDG_1938_OCT_D = "https://newspaperarchive.com/daily-globe-oct-07-1938-p-13/";
+  const U_SOPHIA_OBIT = "https://www.dignitymemorial.com/obituaries/wilmette-il/sophia-delott-8768534";
+  const U_SOPHIA_PCSO = "https://pinellassheriff.gov/19-101-major-accident-investigation-team-investigates-a-fatal-vehicle-vs-bicycle-crash-in-indian-rocks-beach";
+  const U_SOPHIA_FOX13 = "https://www.fox13news.com/news/deputies-17-year-old-bicyclist-hit-killed-by-drunk-driver";
 
   // Update existing core links for Sarah (DeLott) Novak, Rob, and Maxx
   const sarah = DB.P.find(p => p.id === "sarah_novak");
@@ -670,7 +673,7 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       g: 2, dir: 1, liv: 1, st: "proven",
       b: "Chicago / Lincolnwood, Illinois",
       res: "Chicago / Lincolnwood → Deerfield (raised kids) → Libertyville, IL",
-      nt: "Born and grew up in Chicago (suburb Lincolnwood; Niles West High School Spectrum 1963); raised Sarah, Rebecca, and Joshua with Karen in Deerfield, Illinois, then moved to Libertyville, Illinois.",
+      nt: "Born and grew up in Chicago (suburb Lincolnwood; Niles West High School Spectrum 1963); raised Sarah, Rebecca, and Joshua with Karen in Deerfield, Illinois, then moved to Libertyville, Illinois. Spells surname Delott (lowercase 'l'), while Karen notes his sister Gail and brothers likely capitalize the 'L' (DeLott), as does daughter Sarah (DeLott) Novak.",
       p: [
         { n: "Jack Delott", id: "jack_delott", r: "father" },
         { n: "Marion (Rabin) Delott", id: "marion_rabin_delott", r: "mother" }
@@ -696,9 +699,10 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       m: [{ s: "Herlene (Sklar) Delott (daughter of Harry & Alice Borkin Sklar, 1918–2003)" }],
       c: [
         { n: "Hollee (Delott) Meged", id: "hollee_delott_meged" },
-        { n: "Genee (Delott) Glazier (Likely)", id: "genee_delott_glazier" },
-        { n: "H. Kenneth Delott (Likely)", id: "h_kenneth_delott" }
+        { n: "Genee (Delott) Glazier", id: "genee_delott_glazier" },
+        { n: "H. Kenneth Delott", id: "h_kenneth_delott" }
       ],
+      nt: "Living; son of Jack & Marion (Rabin) Delott; married Herlene (Sklar) Delott (daughter of Harry & Alice Borkin Sklar, 1918–2003); father of Hollee, Genee, and H. Kenneth Delott. Karen notes Michael's sister and brothers likely capitalize the 'L' (DeLott).",
       u: [U_MARION, U_JACK, U_ALICE_SKLAR]
     },
     {
@@ -711,6 +715,7 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
         { n: "Jack Delott", id: "jack_delott", r: "father" },
         { n: "Marion (Rabin) Delott", id: "marion_rabin_delott", r: "mother" }
       ],
+      nt: "Living; son of Jack & Marion (Rabin) Delott (Niles West HS Class of 1965). Karen notes Michael's sister and brothers likely capitalize the 'L' (DeLott).",
       u: [U_MARION, U_JACK, U_NILES_1965]
     },
     {
@@ -748,28 +753,42 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       id: "genee_delott_glazier",
       n: "Genee (Delott) Glazier",
       br: "delott",
-      rel: "Sarah's Paternal First Cousin (proven grandchild of Jack & Marion Delott; likely daughter of Harvey & Herlene Delott)",
-      g: 1, dir: 0, liv: 1, st: "likely",
+      rel: "Sarah's Paternal First Cousin (daughter of Harvey & Herlene Delott · Maxx's 1st cousin 1x removed)",
+      g: 1, dir: 0, liv: 1, st: "proven",
       p: [
-        { n: "Harvey Delott (Likely)", id: "harvey_delott", r: "likely father" },
-        { n: "Herlene (Sklar) Delott (Likely)", r: "likely mother" }
+        { n: "Harvey Delott", id: "harvey_delott", r: "father" },
+        { n: "Herlene (Sklar) Delott", r: "mother" }
       ],
       m: [{ s: "Jordan Glazier" }],
+      c: [
+        { n: "Saige Glazier (twin)", id: "saige_glazier" },
+        { n: "Chase Glazier (twin)", id: "chase_glazier" },
+        { n: "Bode Glazier", id: "bode_glazier" }
+      ],
+      nt: "Living; daughter of Harvey & Herlene (Sklar) Delott and granddaughter of Jack & Marion Delott. Married Jordan Glazier; parents of twins Saige & Chase Glazier and son Bode Glazier (confirmed by Karen Marks Delott, 2026-12-12).",
       u: [U_MARION, U_JACK]
     },
     {
       id: "h_kenneth_delott",
       n: "H. Kenneth Delott",
       br: "delott",
-      rel: "Sarah's Paternal First Cousin (proven grandchild of Jack & Marion Delott; likely son of Harvey & Herlene Delott)",
-      g: 1, dir: 0, liv: 1, st: "likely",
+      rel: "Sarah's Paternal First Cousin (son of Harvey & Herlene Delott · Maxx's 1st cousin 1x removed)",
+      g: 1, dir: 0, liv: 1, st: "proven",
       p: [
-        { n: "Harvey Delott (Likely)", id: "harvey_delott", r: "likely father" },
-        { n: "Herlene (Sklar) Delott (Likely)", r: "likely mother" }
+        { n: "Harvey Delott", id: "harvey_delott", r: "father" },
+        { n: "Herlene (Sklar) Delott", r: "mother" }
       ],
-      m: [{ s: "Dawn" }],
-      c: [{ n: "Sophia Delott (Likely)", id: "sophia_delott" }],
-      u: [U_MARION, U_JACK]
+      m: [
+        { s: "Dawn (1st, divorced)" },
+        { s: "Kat (possibly Katerina — 2nd; 3 children, names unknown)" }
+      ],
+      c: [
+        { n: "Sophia 'Sophie' N. Delott (2001–2019)", id: "sophia_delott" },
+        { n: "Jack Delott", id: "jack_delott_kenneth" },
+        { n: "3 children with Kat (names unknown)" }
+      ],
+      nt: "Living; son of Harvey & Herlene (Sklar) Delott and grandson of Jack & Marion Delott. Married 1st Dawn (divorced; parents of the late Sophia N. Delott [2001–2019] and living son Jack Delott); married 2nd Kat (possibly Katerina), with whom he has three children (names unknown). Confirmed by Karen Marks Delott (2026-12-12).",
+      u: [U_MARION, U_JACK, U_SOPHIA_OBIT]
     },
     {
       id: "adam_rocca",
@@ -817,16 +836,72 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       u: [U_JACK, U_JPOST_MEGED]
     },
     {
-      id: "sophia_delott",
-      n: "Sophia Delott",
+      id: "saige_glazier",
+      n: "Saige Glazier",
       br: "delott",
-      rel: "Maxx's Maternal 2nd Cousin / Sarah's 1st Cousin 1x Removed (proven great-granddaughter of Jack Delott; likely daughter of H. Kenneth & Dawn Delott)",
-      g: 0, dir: 0, liv: 1, st: "likely",
+      rel: "Maxx's Maternal 2nd Cousin / Sarah's 1st Cousin 1x Removed (twin child of Genee & Jordan Glazier · great-grandchild of Jack & Marion Delott)",
+      g: 0, dir: 0, liv: 1, st: "proven",
       p: [
-        { n: "H. Kenneth Delott (Likely)", id: "h_kenneth_delott", r: "likely father" },
-        { n: "Dawn (Likely)", r: "likely mother" }
+        { n: "Genee (Delott) Glazier", id: "genee_delott_glazier", r: "mother" },
+        { n: "Jordan Glazier", r: "father" }
       ],
-      u: [U_JACK]
+      nt: "Living; twin of Chase Glazier; sibling of Bode Glazier (confirmed by Karen Marks Delott, 2026-12-12). Privacy protected: name and relationship only.",
+      u: []
+    },
+    {
+      id: "chase_glazier",
+      n: "Chase Glazier",
+      br: "delott",
+      rel: "Maxx's Maternal 2nd Cousin / Sarah's 1st Cousin 1x Removed (twin child of Genee & Jordan Glazier · great-grandchild of Jack & Marion Delott)",
+      g: 0, dir: 0, liv: 1, st: "proven",
+      p: [
+        { n: "Genee (Delott) Glazier", id: "genee_delott_glazier", r: "mother" },
+        { n: "Jordan Glazier", r: "father" }
+      ],
+      nt: "Living; twin of Saige Glazier; sibling of Bode Glazier (confirmed by Karen Marks Delott, 2026-12-12). Privacy protected: name and relationship only.",
+      u: []
+    },
+    {
+      id: "bode_glazier",
+      n: "Bode Glazier",
+      br: "delott",
+      rel: "Maxx's Maternal 2nd Cousin / Sarah's 1st Cousin 1x Removed (son of Genee & Jordan Glazier · great-grandson of Jack & Marion Delott)",
+      g: 0, dir: 0, liv: 1, st: "proven",
+      p: [
+        { n: "Genee (Delott) Glazier", id: "genee_delott_glazier", r: "mother" },
+        { n: "Jordan Glazier", r: "father" }
+      ],
+      nt: "Living; son of Genee (Delott) & Jordan Glazier and brother of twins Saige & Chase Glazier (confirmed by Karen Marks Delott, 2026-12-12). Privacy protected: name and relationship only.",
+      u: []
+    },
+    {
+      id: "sophia_delott",
+      n: "Sophia 'Sophie' N. Delott",
+      br: "delott",
+      rel: "Maxx's Maternal 2nd Cousin / Sarah's 1st Cousin 1x Removed (daughter of H. Kenneth & Dawn Delott · great-granddaughter of Jack Delott)",
+      g: 0, dir: 0, liv: 0, st: "proven",
+      b: "November 8, 2001 (companion Weinstein & Piser listing gives Nov 28, 2001)",
+      d: "June 28, 2019 (age 17) · Indian Rocks Causeway Bridge, Indian Rocks Beach, Pinellas County, Florida",
+      bu: "Memorial Park Cemetery, 9900 Gross Point Rd., Skokie, IL (funeral Jul 5, 2019 at Weinstein & Piser Funeral Home, Wilmette, IL)",
+      p: [
+        { n: "H. Kenneth Delott", id: "h_kenneth_delott", r: "father" },
+        { n: "Dawn", r: "mother" }
+      ],
+      nt: "Named as an infant great-granddaughter in Jack Delott's Dec 2002 Sun-Times obituary; confirmed daughter of H. Kenneth & Dawn Delott (sister of Jack Delott). Played safety — and was the only girl — on the Seminole High School Warhawks football team, and had enlisted to become a U.S. Marine. Tragically struck and killed by a drunk driver on June 28, 2019 (age 17) while cycling in a designated bike lane on the Indian Rocks Causeway Bridge in FL; honored by Pinellas County Sheriff's Office with a May 2022 DUI Wolf Pack dedication in her memory.",
+      u: [U_SOPHIA_OBIT, U_SOPHIA_PCSO, U_SOPHIA_FOX13, U_JACK]
+    },
+    {
+      id: "jack_delott_kenneth",
+      n: "Jack Delott",
+      br: "delott",
+      rel: "Maxx's Maternal 2nd Cousin / Sarah's 1st Cousin 1x Removed (son of H. Kenneth & Dawn Delott · great-grandson of Jack & Marion Delott)",
+      g: 0, dir: 0, liv: 1, st: "proven",
+      p: [
+        { n: "H. Kenneth Delott", id: "h_kenneth_delott", r: "father" },
+        { n: "Dawn", r: "mother" }
+      ],
+      nt: "Living; son of H. Kenneth & Dawn Delott and brother of the late Sophia N. Delott (2001–2019); also has three half-siblings from Kenneth's second marriage to Kat (confirmed by Karen Marks Delott, 2026-12-12). Privacy protected: name and relationship only.",
+      u: []
     },
     {
       id: "karen_marks_delott",
@@ -950,11 +1025,11 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
         { n: "Gail (DeLott) Rocca", id: "gail_delott_rocca" }
       ],
       b: "May 23, 1913 · Chicago, IL (born Jake Julius Dlot)",
-      res: "Chicago → Lincolnwood → Chicago, IL → Orlando, FL (SSDI last res.: Northbrook, IL)",
-      d: "December 9, 2002 (age 89; SSDI last res. Northbrook, Cook Co., IL; funeral via Buffalo Grove Chapel)",
+      res: "Chicago → Lincolnwood → Chicago, IL → Boynton Beach, FL (SSDI last res.: Northbrook, IL)",
+      d: "December 9, 2002 (age 89; SSDI last res. Northbrook, Cook Co., IL after Boynton Beach, FL; funeral via Buffalo Grove Chapel)",
       bu: "Shalom Memorial Park, 1700 W. Rand Rd., Arlington Heights, Cook County, Illinois",
-      occ: "Truck parts sales (Sun-Times guestbook condolence from 'Annie from Chicago General' — likely General Truck Parts & Equipment Co.)",
-      nt: "Born Jake Julius Dlot to Latvian immigrant parents Hyman & Gussie Dlot. Per Karen (Marks) Delott (2026-12-10), he hated 'Jake' and customers struggled with 'Dlot' in truck parts sales, so he legally changed his name to Jack Delott. 1960s Lincolnwood household corroborated by children's Lincoln Hall Jr. High (1965) & Niles West High School yearbooks (Michael 1963, Ron 1965, Gail 1969). Never resided in Buffalo Grove (Buffalo Grove Chapel was solely the funeral home); SSDI lists last residence at death as Northbrook, IL (indicating return to suburban Cook County near family after Marion passed in FL; daughter Gail & grandson Adam Rocca have documented Orlando, FL ties). Proven extended cousin link to Dennis S. Berman (d. Aug 2024; Harvey recalled Jack taking him to visit 'the cousins'). Remembered in his Dec 11, 2002 Sun-Times obituary as 'a gentleman in every sense of the word,' of 'great personal integrity and enormous generosity.'",
+      occ: "Founder, Central Truck Parts Co. (which later became Quality Truck Parts)",
+      nt: "Born Jake Julius Dlot to Latvian immigrant parents Hyman & Gussie Dlot. Per Karen (Marks) Delott (2026-12-10 & 2026-12-12), he hated 'Jake' and customers struggled with 'Dlot' when he founded Central Truck Parts Co. (later Quality Truck Parts), so he legally changed his name to Jack Delott. 1960s Lincolnwood household corroborated by children's Lincoln Hall Jr. High (1965) & Niles West High School yearbooks (Michael 1963, Ron 1965, Gail 1969). Never resided in Buffalo Grove (Buffalo Grove Chapel was solely the funeral home) and retired with Marion to Boynton Beach, FL — NOT Orlando (daughter Gail & grandson Adam Rocca have separate Orlando, FL ties). SSDI lists his last residence at death as Northbrook, IL (returning near family after Marion passed in Boynton Beach). Proven extended cousin link to Dennis S. Berman (d. Aug 2024; Harvey recalled Jack taking him to visit 'the cousins'). Remembered in his Dec 11, 2002 Sun-Times obituary as 'a gentleman in every sense of the word,' of 'great personal integrity and enormous generosity.'",
       u: [U_JACK, U_MARION, U_SAM, U_ROSE, U_JEANETTE, U_SSDI_DELOTT, U_NILES_1963, U_BERMAN]
     },
     {
@@ -975,10 +1050,10 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
         { n: "Ronald ('Ron') Delott", id: "ronald_delott" },
         { n: "Gail (DeLott) Rocca", id: "gail_delott_rocca" }
       ],
-      res: "Chicago → Lincolnwood → Chicago, IL → Orlando, FL (SSDI last res.: Boynton Beach, FL)",
-      d: "April 2, 2001 (age 84; SSDI last res. Boynton Beach, Palm Beach Co., FL; obituary Apr 5, 2001)",
+      res: "Chicago → Lincolnwood → Chicago, IL → Boynton Beach, FL",
+      d: "April 2, 2001 (age 84; Boynton Beach, Palm Beach Co., FL — confirmed by Karen Delott & SSDI; obituary Apr 5, 2001)",
       bu: "Shalom Memorial Park (Section 3), Arlington Heights, Cook County, Illinois (graveside Apr 6, 2001)",
-      nt: "Born Marion Rabin; lived with Jack in Chicago, Lincolnwood (corroborated by children's Lincoln Hall Jr. High 1965 & Niles West HS 1963/1965/1969 yearbooks), Chicago again, and Florida — never resided in Buffalo Grove (Legacy.com's Buffalo Grove label came solely from Chicago Jewish Funerals' chapel). SSDI nuance: Marion's last residence at death (Apr 2, 2001) is recorded in SSDI as Boynton Beach, Palm Beach County, FL, while daughter Gail & grandson Adam Rocca have documented ties to Orlando, FL. Capitalized the 'L' in 'DeLott' for French/aristocratic flair (per Karen Marks Delott). Her Apr 5, 2001 Chicago Tribune obituary names husband Jack, children Harvey, Michael (Karen), Ronald, and Gail, seven grandchildren (Hollee, Genee, H. Kenneth, Sarah [Rob] Novak, Rebecca, Joshua, Adam), and sisters Florence Abrams and Sylvia Cogan.",
+      nt: "Born Marion Rabin; lived with Jack in Chicago, Lincolnwood (corroborated by children's Lincoln Hall Jr. High 1965 & Niles West HS 1963/1965/1969 yearbooks), Chicago again, and Boynton Beach, Palm Beach County, FL (confirmed by Karen Marks Delott, 2026-12-12, and SSDI — NOT Orlando, and never Buffalo Grove; Legacy.com's Buffalo Grove label came solely from Chicago Jewish Funerals' chapel, while daughter Gail & grandson Adam Rocca have separate Orlando, FL ties). Capitalized the 'L' in 'DeLott' for French/aristocratic flair (per Karen Marks Delott). Her Apr 5, 2001 Chicago Tribune obituary names husband Jack, children Harvey, Michael (Karen), Ronald, and Gail, seven grandchildren (Hollee, Genee, H. Kenneth, Sarah [Rob] Novak, Rebecca, Joshua, Adam), and sisters Florence Abrams and Sylvia Cogan.",
       u: [U_MARION, U_JACK, U_FLORENCE, U_SSDI_DELOTT, U_LINCOLN_HALL_1965]
     },
     {
@@ -1076,13 +1151,14 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       rel: "Sarah's Maternal Great-Grandfather (Alan Marks's father · Maxx's maternal 2x great-grandfather)",
       g: 4, dir: 1, liv: 0, st: "proven",
       res: "Marquette, Marquette County, Michigan",
+      occ: "School janitor, Marquette, Michigan",
       p: [
-        { n: "H. Marks", id: "h_marks_michigamme", r: "father" },
+        { n: "Capt. H. Marks", id: "h_marks_michigamme", r: "father" },
         { n: "Maria (Johns) Marks", id: "maria_marks_michigamme", r: "mother" }
       ],
       m: [{ s: "Margaret (Martinson) Marks", id: "margaret_martinson_marks" }],
       c: [{ n: "Alan Marks", id: "alan_marks" }],
-      nt: "Father of Alan Marks; son of H. & Maria (Johns) Marks of Michigamme, MI. Confirmed in Marquette, MI as 'Mr. and Mrs. Howard Marks' attending his uncle Thomas Johns's Oct 1938 Rockland funeral (Ironwood Daily Globe, Oct 7, 1938, p. 13) and hosting his mother Maria Marks and sister Ethel M. (Marks) Lahti of Kenton in Feb 1942 (Ironwood Daily Globe, Feb 7, 1942, p. 3).",
+      nt: "Father of Alan Marks; son of Capt. H. & Maria (Johns) Marks of Michigamme, MI. Worked as a janitor in schools in Marquette, Michigan (per granddaughter Karen Marks Delott, 2026-12-12). Confirmed in Marquette, MI as 'Mr. and Mrs. Howard Marks' attending his uncle Thomas Johns's Oct 1938 Rockland funeral (Ironwood Daily Globe, Oct 7, 1938, p. 13) and hosting his mother Maria Marks and sister Ethel M. (Marks) Lahti of Kenton in Feb 1942 (Ironwood Daily Globe, Feb 7, 1942, p. 3).",
       u: [
         "https://newspaperarchive.com/daily-globe-feb-07-1942-p-3/",
         U_IDG_1938_OCT_D
@@ -1095,10 +1171,10 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       rel: "Sarah's Maternal Great-Grandmother (Alan Marks's mother · Maxx's maternal 2x great-grandmother)",
       g: 4, dir: 1, liv: 0, st: "proven",
       res: "Michigamme, Marquette County, Michigan (hometown) → Baraga, MI (1917–1919) → Marquette, Marquette County, Michigan",
-      occ: "Teacher, Baraga High School, Baraga, Michigan (1917–1919, The L'Anse Sentinel)",
+      occ: "Teacher (early grades near Michigamme & Baraga High School, 1917–1919) & pianist",
       m: [{ s: "Howard Marks", id: "howard_marks" }],
       c: [{ n: "Alan Marks", id: "alan_marks" }],
-      nt: "Maiden surname Martinson; proven Michigamme, MI hometown (the exact same mining village as Howard Marks's parents!) and Baraga High School teaching career (The L'Anse Sentinel: Jun 30, 1917 p. 13; Feb 7, 1919 p. 5 returning as Baraga HS reopened after a 20-week influenza closure; May 30, 1919 p. 5). Likely married Howard Marks after May 1919; resided in Marquette, MI ('Mr. and Mrs. Howard Marks', Ironwood Daily Globe, Oct 7, 1938 p. 13 & Feb 7, 1942 p. 3). Mother of Alan Marks.",
+      nt: "Maiden surname Martinson; 100% Norwegian heritage, taught early grades near Michigamme, and played piano (per granddaughter Karen Marks Delott, 2026-12-12). Proven Michigamme, MI hometown (the exact same mining village as Howard Marks's parents!) and Baraga High School teaching career (The L'Anse Sentinel: Jun 30, 1917 p. 13; Feb 7, 1919 p. 5 returning as Baraga HS reopened after a 20-week influenza closure; May 30, 1919 p. 5). Likely married Howard Marks after May 1919; resided in Marquette, MI ('Mr. and Mrs. Howard Marks', Ironwood Daily Globe, Oct 7, 1938 p. 13 & Feb 7, 1942 p. 3). Mother of Alan Marks.",
       u: [U_LANSE_1917, U_LANSE_1919_FEB, U_LANSE_1919_MAY, "https://newspaperarchive.com/daily-globe-feb-07-1942-p-3/", U_IDG_1938_OCT_D]
     },
     {
@@ -1171,7 +1247,7 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       b: "Unknown · Resided in Madison, Dane County, Wisconsin by Aug 1951",
       d: "Before September 14, 2023 · Madison / Dane County, Wisconsin (likely)",
       dc: "likely",
-      nt: "Proven father of Karen (Marks) Delott and Richard Alan ('Rick') Marks via Rick's Sept 2023 Gunderson Funeral Home obituary.",
+      nt: "Proven father of Karen (Marks) Delott and Richard Alan ('Rick') Marks via Rick's Sept 2023 Gunderson Funeral Home obituary. Family memory (per daughter Karen Marks Delott, 2026-12-12): as a boy in Upper Michigan, Alan used to be sent out to fetch his grandfather Capt. H. Marks from the bar.",
       u: [U_RICK, U_RICK_MAD]
     },
     {
@@ -1237,7 +1313,7 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       p: "Chicago Tribune (via Legacy.com)",
       h: "Marion Delott (nee Rabin) Obituary — Chicago / Shalom Memorial Park",
       b: ["delott"],
-      s: "Death notice for Marion Delott, nee Rabin (lived in Chicago, Lincolnwood & Orlando, FL; Buffalo Grove chapel notice), wife of Jack; mother of Harvey, Michael (Karen), Ronald, and Gail; grandmother of Sarah (Rob) Novak, Rebecca Delott, Joshua Delott, and four cousins; sister of Florence Abrams and Sylvia Cogan. Graveside service Apr 6 at Shalom Memorial Park (Section 3), Arlington Heights.",
+      s: "Death notice for Marion Delott, nee Rabin (lived in Chicago, Lincolnwood & Boynton Beach, FL; Buffalo Grove chapel notice), wife of Jack; mother of Harvey, Michael (Karen), Ronald, and Gail; grandmother of Sarah (Rob) Novak, Rebecca Delott, Joshua Delott, and four cousins; sister of Florence Abrams and Sylvia Cogan. Graveside service Apr 6 at Shalom Memorial Park (Section 3), Arlington Heights.",
       c: "proven",
       u: U_MARION
     },
@@ -1264,7 +1340,7 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       p: "Chicago Sun-Times (via Legacy.com)",
       h: "Jack Delott Obituary — Chicago / Shalom Memorial Park",
       b: ["delott"],
-      s: "Death notice for Jack Delott (lived in Chicago, Lincolnwood & Orlando, FL; funeral at Chicago Jewish Funerals Buffalo Grove Chapel), husband of the late Marion (nee Rabin); father of Harvey, Michael (Karen), Ronald, and Gail; grandfather of Sarah (Robert) Novak, Rebecca Delott, Joshua Delott, and four cousins; brother of Jeanette Cannell and the late Benjamin De Lott, Samuel De Lott, and Rose Goberstein. Interment at Shalom Memorial Park.",
+      s: "Death notice for Jack Delott (lived in Chicago, Lincolnwood & Boynton Beach, FL; funeral at Chicago Jewish Funerals Buffalo Grove Chapel), husband of the late Marion (nee Rabin); father of Harvey, Michael (Karen), Ronald, and Gail; grandfather of Sarah (Robert) Novak, Rebecca Delott, Joshua Delott, and four cousins; brother of Jeanette Cannell and the late Benjamin De Lott, Samuel De Lott, and Rose Goberstein. Interment at Shalom Memorial Park.",
       c: "proven",
       u: U_JACK
     },
@@ -1287,6 +1363,15 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       u: U_FLORENCE
     },
     {
+      d: "2019-06-28",
+      p: "Weinstein & Piser Funeral Home (Dignity Memorial) / Pinellas County Sheriff / FOX 13 Tampa Bay",
+      h: "Sophia 'Sophie' N. Delott (2001–2019) Obituary & Seminole HS / U.S. Marine Memorial",
+      b: ["delott"],
+      s: "Memorial obituary and Pinellas County news coverage honoring Sophia 'Sophie' N. Delott (b. Nov 8, 2001 [stub lists Nov 28]; d. Jun 28, 2019, age 17), daughter of H. Kenneth & Dawn Delott and great-granddaughter of Jack & Marion Delott. Safety and the only girl on the Seminole High School Warhawks football team and an enlisted U.S. Marine, struck by a drunk driver while cycling on the Indian Rocks Causeway Bridge, FL. Funeral Jul 5, 2019 at Weinstein & Piser (Wilmette, IL); interred Memorial Park Cemetery (Skokie, IL).",
+      c: "proven",
+      u: U_SOPHIA_OBIT
+    },
+    {
       d: "2023-09-14",
       p: "Gunderson Funeral Home / Madison.com",
       h: "Richard Alan 'Rick' Marks Obituary — Madison, Wisconsin",
@@ -1302,14 +1387,20 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
     {
       id: "disc_14_delott",
       t: "Delott vs. DeLott vs. De Lott Surname Spelling Variants (Chicago Sibling Set)",
-      r: "SOLVED BY KAREN (MARKS) DELOTT (2026-12-10): The original family surname from Latvia was DLOT. Jack was born Jake Julius Dlot; he hated 'Jake' and customers had a hard time with 'Dlot' when he went into truck parts sales, so he legally changed his name to Jack Delott (adding the 'E'). His wife Marion (Rabin) Delott later capitalized the 'L' (DeLott) to give it a French/aristocratic flair rather than Russian/Eastern European Jewish roots — a styling granddaughter Sarah (DeLott) Novak still uses today!",
+      r: "SOLVED BY KAREN (MARKS) DELOTT (2026-12-10 & 2026-12-12): The original family surname from Latvia was DLOT. Jack was born Jake Julius Dlot; he hated 'Jake' and customers struggled with 'Dlot' when he started Central Truck Parts Co. (which became Quality Truck Parts), so he legally changed his name to Jack Delott. Wife Marion (Rabin) Delott capitalized the 'L' (DeLott) for French/aristocratic flair. Michael & Karen Delott use lowercase 'l' (Delott), daughter Sarah (DeLott) Novak uses DeLott, and Karen notes Michael's sister Gail (DeLott) Rocca & brothers likely capitalize the 'L'.",
       u: [U_JACK, U_SAM, U_ROSE, U_JEANETTE]
     },
     {
       id: "disc_15_delott",
       t: "Given Name of Rose (Delott) Goberstein's Husband (Alan/Allen vs. 'Abe')",
-      r: "RESOLVED (likely): Jack Delott's Dec 11, 2002 obituary lists his late sister as 'Rose (the late Abe) Goberstein', whereas Rose's own May 11, 2001 Chicago Tribune obituary states 'beloved wife of the late Alan' and Sam DeLott's May 21, 2002 obituary lists 'Rose (Allen) Goberstein'. Two independent obituaries corroborate Alan/Allen; 'Abe' was likely a nickname or clerical error.",
-      u: [U_ROSE, U_SAM, U_JACK]
+      r: "RESOLVED (proven): SSDI confirms Allen Goberstein (1921–1979, Chicago), matching Rose's own May 11, 2001 Chicago Tribune obituary ('Alan') and Sam DeLott's May 21, 2002 Sun-Times obituary ('Allen'); 'Abe' in Jack's Dec 2002 obituary was a nickname or clerical error.",
+      u: [U_ROSE, U_SAM, U_JACK, U_SSDI_GOBERSTEIN]
+    },
+    {
+      id: "disc_16_delott",
+      t: "Jack & Marion Delott Residences: Buffalo Grove Chapel Dateline & Boynton Beach vs. Orlando, FL",
+      r: "FULLY RESOLVED (proven): Karen (Marks) Delott confirmed (2026-12-12) that Jack & Marion lived in Boynton Beach, FL — NOT Orlando, and NEVER in Buffalo Grove (Legacy.com's Buffalo Grove label came solely from Chicago Jewish Funerals' chapel; Marion's obit says 'formerly of Chicago'). Full proven path: Chicago → Lincolnwood (1960s Lincoln Hall & Niles West yearbooks) → Chicago → Boynton Beach, FL (matching Marion's Apr 2, 2001 SSDI), with Jack returning to Northbrook, IL near family before his Dec 9, 2002 passing. Daughter Gail (DeLott) Rocca & grandson Adam Rocca have separate ties in Orlando, FL.",
+      u: [U_MARION, U_JACK, U_SSDI_DELOTT, U_LINCOLN_HALL_1965]
     }
   );
 
@@ -1436,11 +1527,12 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
   DB.P.push(
     {
       id: "h_marks_michigamme",
-      n: "H. Marks",
+      n: "Capt. H. Marks",
       br: "marks",
       rel: "Sarah's Maternal 2x Great-Grandfather (Howard Marks's father · Maxx's maternal 3x great-grandfather)",
       g: 5, dir: 1, liv: 0, st: "proven",
       res: "Michigamme, Marquette County, Michigan",
+      occ: "Mine captain (Upper Peninsula, MI); later railroad track tender on the line through Michigamme",
       m: [{ s: "Maria (Johns) Marks", id: "maria_marks_michigamme" }],
       c: [
         { n: "Howard Marks", id: "howard_marks" },
@@ -1449,7 +1541,7 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
         { n: "Neil Marks", id: "neil_marks_michigamme" },
         { n: "Unnamed Brother (d. childhood fire)", id: "unnamed_brother_howard_marks" }
       ],
-      nt: "Husband of Maria (Johns) Marks of Michigamme, Marquette County, MI (recorded as 'Mrs. H. Marks of Michigamme' in Ironwood Daily Globe, Jul 22, 1936, p. 8). Full given name unknown; Maria lived independently / widowed by 1938–1944.",
+      nt: "Husband of Maria (Johns) Marks of Michigamme, Marquette County, MI (recorded as 'Mrs. H. Marks of Michigamme' in Ironwood Daily Globe, Jul 22, 1936, p. 8; full given name unknown). Per great-granddaughter Karen Marks Delott (2026-12-12), Capt. Marks was an Upper Peninsula mine captain; after a mine cave-in, he refused to ever go back underground and took a job tending a stretch of railroad tracks running through Michigamme. He enjoyed the local bar, and young grandson Alan Marks (Karen's father) used to be sent out to fetch his drunk grandpa home.",
       u: [U_IDG_1936, U_IDG_1942]
     },
     {
@@ -1683,7 +1775,7 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
       b: "1845-11-30 · Germany (immigrated at age 7, ~1852)",
       d: "1935-07-30 · Negaunee, Marquette County, Michigan",
       bu: "Negaunee Cemetery, Block 16 East, Lot 6, Grave 5 (Burial #12132; 327 E. Case St.)",
-      occ: "Jackson Mine worker; Founder of Lee Brothers draying business (1873); Negaunee Fire Chief & Alderman",
+      occ: "Jackson Mine worker; Founder of Lee Brothers Dray Co. (1873 — area beer distributorship, draft horses, road clearing & beer delivery); Negaunee Fire Chief & Alderman",
       p: [
         { n: "Anton Ley / Lee (Likely)", id: "anton_ley_lee", r: "likely father" },
         { n: "Mary A. Ley / Lee (Likely)", id: "mary_a_ley_lee", r: "likely mother" }
@@ -1694,7 +1786,7 @@ const DB = {"U":["https://www.legacy.com/us/obituaries/thegazette/name/paul-nova
         { n: "Roy James Lee (1901–1993, Negaunee's 1st school bus driver)" },
         { n: "10 other children (Albert, Rosamond, George, John, Myrtle, Harry, Ethel, Alice, Richard)" }
       ],
-      nt: "Born in Germany under the surname Ley; immigrated with his family at age 7 (~1852) to Marquette then Negaunee. Worked at Jackson Mine, founded a draying business in 1873 (Lee Brothers), and served as Negaunee Fire Chief and alderman. Likely parents Anton & Mary A. Ley are buried in his exact plot (Block 16 East, Lot 6, Graves 1 & 3).",
+      nt: "Born in Germany under the surname Ley; immigrated with his family at age 7 (~1852) to Marquette then Negaunee. Worked at Jackson Mine, founded Lee Brothers Dray Co. in 1873, and served as Negaunee Fire Chief and alderman. Per great-granddaughter Karen Marks Delott (2026-12-12), Lee Brothers Dray Co. held the area beer distributorship, kept draft horses, and cleared roads while delivering beer — drinking as they worked, more than once the horses returned the wagon to the barn with no driver, forcing family members to retrace the tracks and find 'grandpa' passed out in a snow bank! Likely parents Anton & Mary A. Ley are buried in his exact plot (Block 16 East, Lot 6, Graves 1 & 3).",
       u: [U_LEE_MJ, U_NEGAUNEE_CEM, U_FS_ROSEMOND, U_FS_ROY]
     },
     {
@@ -2555,7 +2647,7 @@ const PROVEN_STORIES = [
     era: "20th Century–Present · Chicago, Madison & Libertyville → Cedar Rapids",
     branch: "Delott & Marks Lines",
     title: "From Chicago & Madison to Cedar Rapids: The Delott & Marks Heritage",
-    subtitle: "Jack (born Jake Julius Dlot) & Marion (Rabin) Delott of Chicago, Lincolnwood & Orlando, Alan & Lydia Marks of Madison, and Michael & Karen Delott",
+    subtitle: "Jack (born Jake Julius Dlot) & Marion (Rabin) Delott of Chicago, Lincolnwood & Boynton Beach, Alan & Lydia Marks of Madison, and Michael & Karen Delott",
     quote: "“A gentleman in every sense of the word, Jack was a man of great personal integrity and enormous generosity throughout his lifetime. He earned the loving respect of all who knew him.” — Chicago Sun-Times, Dec. 11, 2002",
     facts: [
       { label: "Latvia → Chicago → FL", value: "Jack (1913–2002) & Marion (1917–2001) Delott" },
@@ -2564,7 +2656,7 @@ const PROVEN_STORIES = [
       { label: "Deerfield & Libertyville → CR", value: "Michael & Karen Delott → Sarah (DeLott) Novak & Maxx" }
     ],
     paragraphs: [
-      "Sarah (DeLott) Novak's paternal ancestry—originally the Latvian surname Dlot—was rooted in Chicago's Jewish community. Her grandfather Jack Delott (May 23, 1913 – December 9, 2002), born Jake Julius Dlot to Latvian immigrants Hyman and Gussie Dlot, legally changed his name to Jack Delott when entering truck parts sales. He and his wife Marion (Rabin) Delott (February 28, 1917 – April 2, 2001)—who capitalized the L in DeLott for French flair—lived in Chicago, then the suburb of Lincolnwood, then Chicago again, and finally Orlando, Florida, before both were laid to rest at Shalom Memorial Park in Arlington Heights alongside Jack's sister Rose (Delott) Goberstein (d. May 2001), while Jack's brother Samuel (“Sam”) DeLott (1910–2002) rests at Chicago's Westlawn Cemetery.",
+      "Sarah (DeLott) Novak's paternal ancestry—originally the Latvian surname Dlot—was rooted in Chicago's Jewish community. Her grandfather Jack Delott (May 23, 1913 – December 9, 2002), born Jake Julius Dlot to Latvian immigrants Hyman and Gussie Dlot, legally changed his name to Jack Delott when he started Central Truck Parts Co. (which later became Quality Truck Parts). He and his wife Marion (Rabin) Delott (February 28, 1917 – April 2, 2001)—who capitalized the L in DeLott for French flair—lived in Chicago, then the suburb of Lincolnwood, then Chicago again, and retired to Boynton Beach, Florida (confirmed by Karen Delott and Marion's SSDI; never Buffalo Grove or Orlando), before both were laid to rest at Shalom Memorial Park in Arlington Heights alongside Jack's sister Rose (Delott) Goberstein (d. May 2001), while Jack's brother Samuel (“Sam”) DeLott (1910–2002) rests at Chicago's Westlawn Cemetery.",
       "On Sarah's maternal side, her mother Karen (Marks) Delott's parents, Alan Marks and Lydia (Steele) Marks, raised their family in Madison, Wisconsin. Karen's brother Richard Alan (“Rick”) Marks was born in Madison on August 7, 1951, graduated from LaFollette High School in 1969, earned a geology and physical geography degree from the University of Wisconsin–Eau Claire, worked more than 35 years as a Return Drug Specialist for Walgreens, and mentored youth as a Little League coach, Scout Leader, and Geography Advisor for the Four Lakes Council of Boy Scouts before his passing on September 14, 2023.",
       "Michael and Karen (Marks) Delott raised their three children—Sarah, Rebecca, and Joshua—in Deerfield, Illinois, before later moving to Libertyville, Illinois. All three children are lovingly named in both Marion's April 2001 Chicago Tribune obituary and Jack's December 2002 Chicago Sun-Times obituary. When Sarah (DeLott) Novak married Robert (“Rob”) Novak, their union joined the Chicago and Madison Delott–Marks heritage with the Cedar Rapids Novak–Molumby–Townsend chronicle for their son Maxx."
     ],
@@ -2592,8 +2684,8 @@ const PROVEN_STORIES = [
     ],
     paragraphs: [
       "Long before Alan and Lydia (Steele) Marks raised their children in Madison, Wisconsin, both halves of their family were deeply rooted in Marquette County on Michigan's Upper Peninsula iron range. Lydia's paternal grandfather, Samuel H. Steele Sr., was born in Glasgow, Scotland (recorded Feb. 6, 1825 on Negaunee Cemetery records) and immigrated to North America at age 16. Married to Isabella Cummins (1835–1908) around 1855, Samuel enlisted on November 23, 1864 as a Private in Company F, 15th Michigan Infantry, marching through the Carolinas Campaign and the Battle of Bentonville (March 1865) before mustering out at Little Rock, Arkansas in August 1865. After working at Bruce Mines, Ontario and as a carpenter in Ishpeming (1870), he settled on Case Street in Negaunee in 1872. Upon his death on April 4, 1900, he was buried with Masonic and A.O.U.W. honors in Negaunee Cemetery (Block 29 West, Lot 29), alongside Isabella and their daughter Lydia E. Steele (1864–1922)—a legendary 37-year Negaunee educator and Negaunee High School Principal (1906–1909) for whom Lydia (Steele) Marks was named.",
-      "Across town in Negaunee, Lydia's maternal grandfather, Henry A. Lee (originally spelled Ley), was born in Germany on November 30, 1845 and immigrated with his family at age seven (~1852). After working at the historic Jackson Mine, Henry founded a draying business in 1873 (later Lee Brothers) and served his adopted city as Negaunee Fire Chief and alderman until his passing on July 30, 1935. In May 1878 he married Negaunee native pioneer Mary Teal Mall (1858–1938), and together they raised twelve children—including Roy James Lee (Negaunee's first school bus driver) and Maud Emma (Lee) Steele (1882–1972). Maud married Charles M. Steele (1878–1943), who resided at 225 E. Main Street and owned both adjacent Negaunee Cemetery Lots 28 and 29, where Charles, Maude, Samuel Sr., Isabella, Lydia E., and Samuel Jr. all rest side by side.",
-      "Just twelve miles east on Lake Superior, Alan Marks's parents, Howard Marks and Margaret (Martinson) Marks, made their home in Marquette, Michigan—and both traced their roots to the exact same Marquette County mining village of Michigamme. Three notices in The L'Anse Sentinel (1917–1919) confirm Margaret Martinson's hometown of Michigamme and document her teaching career at Baraga High School, including returning in February 1919 as the school reopened after a 20-week influenza closure. Howard's parents, H. Marks and Maria (Johns) Marks, also lived in Michigamme. The October 7, 1938 Ironwood Daily Globe obituary of Maria's brother Thomas Johns (1862–1938, born at Rockland's Flint Steel Mine, longtime miner at the Michigan Mine in Rockland, and interred at Woodlawn Cemetery) proved Maria's maiden surname was Johns and named her brother George Johns of Cardwell, Montana; Maria Marks of Michigamme, Mr. and Mrs. Howard Marks of Marquette, and Howard's sister Ethel of Kenton all attended Thomas's funeral.",
+      "Across town in Negaunee, Lydia's maternal grandfather, Henry A. Lee (originally spelled Ley), was born in Germany on November 30, 1845 and immigrated with his family at age seven (~1852). After working at the historic Jackson Mine, Henry founded Lee Brothers Dray Co. in 1873 and served his adopted city as Negaunee Fire Chief and alderman until his passing on July 30, 1935. Per family lore from Karen (Marks) Delott, Lee Brothers Dray Co. held the area beer distributorship, kept teams of draft horses, and cleared roads while delivering beer—and because the drivers drank as they worked, more than once the horses returned the wagon to the barn with no driver, forcing the family to retrace the tracks and find “grandpa” passed out in a snow bank! In May 1878 he married Negaunee native pioneer Mary Teal Mall (1858–1938), and together they raised twelve children—including Roy James Lee (Negaunee's first school bus driver) and Maud Emma (Lee) Steele (1882–1972). Maud married Charles M. Steele (1878–1943), who resided at 225 E. Main Street and owned both adjacent Negaunee Cemetery Lots 28 and 29, where Charles, Maude, Samuel Sr., Isabella, Lydia E., and Samuel Jr. all rest side by side.",
+      "Just twelve miles east on Lake Superior, Alan Marks's parents, Howard Marks—who worked as a janitor in Marquette schools—and Margaret (Martinson) Marks—100% Norwegian, a pianist, and an early-grades teacher near Michigamme—made their home in Marquette, Michigan, with both tracing their roots to the exact same Marquette County mining village of Michigamme. Three notices in The L'Anse Sentinel (1917–1919) confirm Margaret Martinson's hometown of Michigamme and document her teaching career at Baraga High School, including returning in February 1919 as the school reopened after a 20-week influenza closure. Howard's parents, Capt. H. Marks and Maria (Johns) Marks, also lived in Michigamme. Per Karen's family history, Capt. Marks was an Upper Peninsula mine captain who refused to ever go back underground after a mine cave-in, taking a job tending a stretch of railroad tracks running through Michigamme—and young grandson Alan Marks used to be sent out to fetch his tipsy grandpa from the bar. The October 7, 1938 Ironwood Daily Globe obituary of Maria's brother Thomas Johns (1862–1938, born at Rockland's Flint Steel Mine, longtime miner at the Michigan Mine in Rockland, and interred at Woodlawn Cemetery) proved Maria's maiden surname was Johns and named her brother George Johns of Cardwell, Montana; Maria Marks of Michigamme, Mr. and Mrs. Howard Marks of Marquette, and Howard's sister Ethel of Kenton all attended Thomas's funeral.",
       "Primary clippings in the Ironwood Daily Globe and Escanaba Daily Press (1936–1955) further illuminate Howard's sister, Ethel M. (Marks) Lahti (October 9, 1887 – April 1984, age 96) of Kenton and later Constantine, Michigan, alongside brothers Harry Marks of Duluth, Minnesota, and Upper Michigan semi-pro baseball player Neil Marks. Ethel's son Alger M. Lahti worked for three years at the Michigan Department of Conservation regional headquarters in Marquette before serving overseas in Iran as a U.S. Army Corporal during World War II (April 1943), later returning to Conservation Officer duty in Marquette, while Ethel's daughter Rhea (Lahti) Tracy taught intermediate school in Frankfort before settling with husband James Tracy in Munising and Constantine. Together, these Scottish, German, and Upper Peninsula mining, teaching, and public-service lines converged in Madison, Wisconsin, Deerfield, and Libertyville, Illinois before joining the Novak chronicle in Cedar Rapids."
     ],
     sources: [
@@ -2839,7 +2931,7 @@ const MAP_LOCATIONS = {
     highlight: "Late 20th Century–Present",
     ancestors: ["Jack Delott (d. Dec 2002)", "Marion (Rabin) Delott (d. Apr 2001)", "Rose (Delott) Goberstein (d. May 2001)", "Michael & Karen (Marks) Delott"],
     facts: [
-      "Jack and Marion (Rabin) Delott lived in Chicago, Lincolnwood, Chicago again, and finally Orlando, Florida (never Buffalo Grove—the obituary dateline came from Chicago Jewish Funerals' Buffalo Grove Chapel); both are interred at Shalom Memorial Park in Arlington Heights alongside Jack's sister Rose (Delott) Goberstein.",
+      "Jack (founder of Central Truck Parts Co., later Quality Truck Parts) and Marion (Rabin) Delott lived in Chicago, Lincolnwood, Chicago again, and Boynton Beach, Florida (never Buffalo Grove or Orlando—the obituary dateline came from Chicago Jewish Funerals' Buffalo Grove Chapel); both are interred at Shalom Memorial Park in Arlington Heights alongside Jack's sister Rose (Delott) Goberstein.",
       "Michael (born & raised in Chicago / Lincolnwood) and Karen (born in Marquette, MI; raised in Madison, WI) raised Sarah, Rebecca, and Joshua in Deerfield, IL before moving to Libertyville, Lake County, Illinois.",
       "Both Marion's (2001) and Jack's (2002) obituaries name grandchildren Sarah (Rob/Robert) Novak, Rebecca Delott, and Joshua Delott."
     ],
@@ -2885,7 +2977,7 @@ const MAP_LOCATIONS = {
     ],
     facts: [
       "1872–1900: Glasgow-born Civil War veteran Samuel H. Steele Sr. (Co. F, 15th MI Inf.) settled on Case Street with wife Isabella (Cummins) Steele; daughter Lydia E. Steele taught 37 years in Negaunee and served as High School Principal (1906–1909).",
-      "1852–1938: German-born Henry A. Lee (Ley) worked at Jackson Mine, founded the 1873 Lee Brothers draying business, and served as Negaunee Fire Chief & alderman alongside native-born wife Mary Teal (Mall) Lee.",
+      "1852–1938: German-born Henry A. Lee (Ley) worked at Jackson Mine, founded the 1873 Lee Brothers Dray Co. (beer distributorship with draft horses clearing roads & delivering beer—famous in family lore for horses bringing the wagon back to the barn while 'grandpa' slept in a snow bank!), and served as Negaunee Fire Chief & alderman alongside native-born wife Mary Teal (Mall) Lee.",
       "1910–1972: Charles M. Steele (225 E. Main St.) and Maude L. (Lee) Steele owned adjacent Negaunee Cemetery Lots 28 & 29, uniting three generations of the Steele family."
     ],
     sources: [
@@ -2904,16 +2996,16 @@ const MAP_LOCATIONS = {
     nat: { x: 416, y: 92 },
     highlight: "1936–1946 · Marks Family Anchor",
     ancestors: [
-      "Howard Marks (Marquette, 1942)",
-      "Margaret (Martinson) Marks (Marquette)",
-      "H. Marks (Michigamme, MI)",
-      "Maria Marks (Michigamme, 1936–1944)",
-      "Harry Marks (Duluth), Mrs. Matt Lahti (Kenton), Neil Marks (U.P. sub-pro baseball, d. early 20s) & unnamed brother (d. childhood fire)"
+      "Howard Marks (Marquette school janitor)",
+      "Margaret (Martinson) Marks (100% Norwegian, teacher & pianist)",
+      "Capt. H. Marks (Mine Captain → Michigamme RR track tender)",
+      "Maria (Johns) Marks (Michigamme, 1936–1944)",
+      "Harry Marks (Duluth), Ethel M. Lahti (Kenton), Neil Marks (U.P. sub-pro baseball, d. early 20s) & unnamed brother (d. childhood fire)"
     ],
     facts: [
-      "1936–1944: H. Marks and Maria Marks were rooted in Michigamme, Marquette County ('Mrs. H. Marks of Michigamme', Ironwood Daily Globe, Jul 22, 1936).",
-      "Feb 7, 1942: Ironwood Daily Globe confirms 'Mr. and Mrs. Howard Marks' living in Marquette when visited by Howard's mother Mrs. Maria Marks and sister Mrs. Matt Lahti of Kenton.",
-      "Howard and Margaret (Martinson) Marks were the parents of Alan Marks, who married Negaunee's Lydia Steele and raised their family in Madison, Wisconsin."
+      "Michigamme: Mine captain Capt. H. Marks left the mines forever after a cave-in to tend railroad tracks through Michigamme (young grandson Alan Marks used to fetch him from the bar); wife Maria (Johns) Marks lived in Michigamme through at least 1944.",
+      "Marquette: Howard Marks worked as a janitor in Marquette schools, and wife Margaret Martinson (100% Norwegian, pianist) taught early grades near Michigamme and at Baraga High School (1917–1919); confirmed in Marquette in 1938 & 1942.",
+      "Howard and Margaret (Martinson) Marks were the parents of Alan Marks, who married Negaunee's Lydia Steele and raised Karen & Rick in Madison, Wisconsin."
     ],
     sources: [
       { label: "Ironwood Daily Globe (Feb 7, 1942, p. 3) — Howard & Maria Marks", url: "https://newspaperarchive.com/daily-globe-feb-07-1942-p-3/" },
@@ -3052,7 +3144,7 @@ const SARAH_IDS = new Set([
   "michael_delott", "karen_marks_delott", "richard_alan_marks",
   "harvey_delott", "ronald_delott", "gail_delott_rocca",
   "hollee_delott_meged", "genee_delott_glazier", "h_kenneth_delott", "adam_rocca",
-  "ilan_meged", "oren_meged", "brielle_meged", "sophia_delott",
+  "ilan_meged", "oren_meged", "brielle_meged", "saige_glazier", "chase_glazier", "bode_glazier", "sophia_delott", "jack_delott_kenneth",
   "hyman_delott", "gussie_delott", "jack_delott", "marion_rabin_delott", "benjamin_delott", "samuel_delott",
   "rose_delott_goberstein", "jeanette_delott_cannell", "florence_rabin_abrams",
   "alan_marks", "lydia_steele_marks", "howard_marks", "margaret_martinson_marks", "charles_steele", "maude_lee_steele",
@@ -3106,7 +3198,7 @@ const COMBINED_UNKNOWN_CHILDREN = {
   townsend_parents_unknown: [{ id: "arthur_a_townsend", n: "Arthur A. Townsend" }],
   margaret_parents_unknown: [{ id: "margaret_townsend", n: "Margaret (Unknown) Townsend" }],
   delott_parents_unknown: [
-    { id: "jack_delott", n: "Jack DeLott" },
+    { id: "jack_delott", n: "Jack Delott" },
     { id: "benjamin_delott", n: "Benjamin DeLott" },
     { id: "samuel_delott", n: "Samuel DeLott" },
     { id: "rose_delott_goberstein", n: "Rose (DeLott) Goberstein" },
@@ -3851,7 +3943,7 @@ function syncStats() {
 }
 
 // =========================================================================
-// UNIFIED 7-GENERATION PAN-AND-ZOOM SVG MASTER TREE MODULE (121 NODES)
+// UNIFIED 7-GENERATION PAN-AND-ZOOM SVG MASTER TREE MODULE (125 NODES)
 // =========================================================================
 (function initMasterTree() {
       const ROW_Y = {
@@ -3883,7 +3975,7 @@ function syncStats() {
         { row: 7, tag: 'Gen -1', desc: 'Next Gen' }
       ];
 
-      // 121 non-overlapping nodes across all 7 generations anchored at Maxx (Gen 0)
+      // 125 non-overlapping nodes across all 7 generations anchored at Maxx (Gen 0)
       const NODES = [
         // --- ROW 1 (Gen +5: 3x Great-Grandparents — 1800s IA Leads & Proven MI Iron Range Roots) ---
         {
@@ -3941,10 +4033,10 @@ function syncStats() {
           sub: "1845–1935 · Germany / Chief",
           status: "proven", branch: "marks",
           rel: "Gen +5 · Maternal 3x Great-Grandfather of Maxx (Maude Lee Steele's Father)",
-          detail: "b. Nov 30, 1845 Germany (Ley); immigrated age 7; Jackson Mine, 1873 Lee Brothers draying, Negaunee Fire Chief & alderman; d. Jul 30, 1935 (Block 16 Lot 6). Gen +6 likely parents: Anton (~1815–1879) & Mary A. Ley (~1822–1888) in same plot.",
-          sourceLabel: "The Mining Journal (Nov 15, 2025) & Negaunee Cem.",
+          detail: "b. Nov 30, 1845 Germany (Ley); immigrated age 7; Jackson Mine, 1873 Lee Brothers Dray Co. (beer distributorship & draft horses clearing roads—horses famously brought the wagon back to the barn while 'grandpa' slept in a snow bank!), Negaunee Fire Chief & alderman; d. Jul 30, 1935 (Block 16 Lot 6). Gen +6 likely parents: Anton (~1815–1879) & Mary A. Ley (~1822–1888).",
+          sourceLabel: "The Mining Journal (Nov 15, 2025) & Karen Delott",
           sourceUrl: "https://www.miningjournal.net/news/2025/11/roy-lee-was-a-pioneer-in-transportation/",
-          search: "Henry A Lee Ley Germany Negaunee Fire Chief Anton Mary"
+          search: "Henry A Lee Ley Germany Negaunee Fire Chief Anton Mary beer dray horses snow bank"
         },
         {
           id: "mary_teal_mall_lee",
@@ -3960,19 +4052,19 @@ function syncStats() {
         },
         {
           id: "h_marks_michigamme",
-          row: 1, x: 8904, w: 134,
-          name: "H. Marks",
-          sub: "Michigamme, MI",
+          row: 1, x: 8904, w: 172,
+          name: "Capt. H. Marks",
+          sub: "Mine Capt. · Michigamme",
           status: "proven", branch: "marks",
           rel: "Gen +5 · Maternal 3x Great-Grandfather of Maxx (Howard Marks's Father)",
-          detail: "Husband of Maria (Johns) Marks of Michigamme, Marquette Co., MI ('Mrs. H. Marks of Michigamme', Ironwood Daily Globe, Jul 22, 1936); father of Howard, Ethel M. Lahti (Kenton), Harry (Duluth), Neil & unnamed brother.",
-          sourceLabel: "Ironwood Daily Globe (Jul 22, 1936)",
+          detail: "Upper Peninsula mine captain & husband of Maria (Johns) Marks of Michigamme, MI; after a mine cave-in never went back underground and tended railroad tracks through Michigamme (young grandson Alan Marks fetched him from the bar). Father of Howard, Ethel M. Lahti, Harry, Neil & unnamed brother.",
+          sourceLabel: "Ironwood Daily Globe (Jul 22, 1936) & Karen Delott",
           sourceUrl: "https://newspaperarchive.com/daily-globe-jul-22-1936-p-8/",
-          search: "H Marks Maria Johns Michigamme Marquette Howard Ethel Harry Neil"
+          search: "Capt H Marks Captain mine cave-in railroad Michigamme Maria Johns Howard Ethel Harry Neil"
         },
         {
           id: "maria_marks_michigamme",
-          row: 1, x: 9064, w: 186,
+          row: 1, x: 9102, w: 186,
           name: "Maria (Johns) Marks",
           sub: "Michigamme · née Johns",
           status: "proven", branch: "marks",
@@ -4132,25 +4224,25 @@ function syncStats() {
           id: "howard_marks",
           row: 2, x: 8596, w: 154,
           name: "Howard Marks",
-          sub: "Marquette, MI · 1942",
+          sub: "Marquette · Janitor",
           status: "proven", branch: "marks",
           rel: "Gen +4 · Maternal 2x Great-Grandfather of Maxx (Alan Marks's Father)",
-          detail: "Son of H. & Maria (Johns) Marks of Michigamme, MI; married Margaret (Martinson) Marks; confirmed in Marquette, MI (Oct 1938 & Feb 1942 Ironwood Daily Globe).",
-          sourceLabel: "Ironwood Daily Globe (Feb 7, 1942)",
+          detail: "Son of Capt. H. & Maria (Johns) Marks of Michigamme, MI; worked as a janitor in Marquette schools; married Margaret (Martinson) Marks; confirmed in Marquette, MI (Oct 1938 & Feb 1942 Ironwood Daily Globe).",
+          sourceLabel: "Ironwood Daily Globe (Feb 7, 1942) & Karen Delott",
           sourceUrl: "https://newspaperarchive.com/daily-globe-feb-07-1942-p-3/",
-          search: "Howard Marks Margaret Martinson Marquette Michigamme Michigan Alan"
+          search: "Howard Marks Margaret Martinson Marquette janitor school Michigamme Michigan Alan"
         },
         {
           id: "margaret_martinson_marks",
           row: 2, x: 8776, w: 246,
           name: "Margaret (Martinson) Marks",
-          sub: "Michigamme → Marquette",
+          sub: "Norwegian · Teacher · Piano",
           status: "proven", branch: "marks",
           rel: "Gen +4 · Maternal 2x Great-Grandmother of Maxx (Alan Marks's Mother)",
-          detail: "Maiden name Martinson; hometown Michigamme, MI & Baraga High School teacher (1917–1919, L'Anse Sentinel); married Howard Marks; resided in Marquette, MI; mother of Alan Marks.",
-          sourceLabel: "The L'Anse Sentinel (1917–1919) & Daily Globe",
+          detail: "100% Norwegian heritage, pianist, taught early grades near Michigamme & Baraga High School (1917–1919, L'Anse Sentinel); hometown Michigamme, MI; married Howard Marks; resided in Marquette, MI; mother of Alan Marks.",
+          sourceLabel: "The L'Anse Sentinel (1917–1919) & Karen Delott",
           sourceUrl: "https://newspaperarchive.com/the-lanse-sentinel-feb-07-1919-p-5/",
-          search: "Margaret Martinson Marks Howard Michigamme Baraga Marquette Teacher Alan"
+          search: "Margaret Martinson Marks Howard Michigamme Baraga Marquette Teacher Norwegian piano Alan"
         },
         {
           id: "mrs_matt_lahti_marks",
@@ -4245,10 +4337,10 @@ function syncStats() {
           sub: "1913–2002 · Chicago, IL",
           status: "proven", branch: "delott",
           rel: "Gen +3 · Maternal Great-Grandfather of Maxx (Sarah's Grandfather)",
-          detail: "Born Jake Julius Dlot (May 23, 1913 – Dec 9, 2002; Chicago → Lincolnwood → Chicago → Orlando, FL; SSDI last res. Northbrook, IL; buried Shalom Memorial Park). Truck parts sales; father of Harvey, Michael, Ronald & Gail.",
-          sourceLabel: "Chicago Sun-Times (Dec 11, 2002) & SSDI",
+          detail: "Born Jake Julius Dlot (May 23, 1913 – Dec 9, 2002; Chicago → Lincolnwood → Chicago → Boynton Beach, FL; SSDI last res. Northbrook, IL; buried Shalom Memorial Park). Founded Central Truck Parts Co. (later Quality Truck Parts); father of Harvey, Michael, Ronald & Gail.",
+          sourceLabel: "Chicago Sun-Times (Dec 11, 2002) & Karen Delott",
           sourceUrl: "https://legacy.suntimes.com/us/obituaries/chicagosuntimes/name/jack-delott-obituary?id=30187107",
-          search: "Jack Delott DeLott Jake Julius Dlot Latvia truck parts Ben Sam Rose Goberstein Jeanette Cannell"
+          search: "Jack Delott DeLott Jake Julius Dlot Latvia Central Truck Parts Quality Truck Parts Boynton Beach Ben Sam Rose Goberstein Jeanette Cannell"
         },
         {
           id: "marion_rabin_delott",
@@ -4257,7 +4349,7 @@ function syncStats() {
           sub: "1917–2001 · Chicago, IL",
           status: "proven", branch: "delott",
           rel: "Gen +3 · Maternal Great-Grandmother of Maxx (Sarah's Grandmother)",
-          detail: "b. Feb 28, 1917 – d. Apr 2, 2001 (Chicago → Lincolnwood [Niles West/Lincoln Hall yearbooks] → Chicago → FL; SSDI last res. Boynton Beach, FL; buried Shalom Memorial Park Sec. 3). Capitalized the L in 'DeLott'.",
+          detail: "b. Feb 28, 1917 – d. Apr 2, 2001 (Chicago → Lincolnwood [Niles West/Lincoln Hall yearbooks] → Chicago → Boynton Beach, FL; buried Shalom Memorial Park Sec. 3). Capitalized the L in 'DeLott'.",
           sourceLabel: "Chicago Tribune (Apr 5, 2001) & SSDI",
           sourceUrl: "https://www.legacy.com/us/obituaries/chicagotribune/name/marion-delott-obituary?id=2285392",
           search: "Marion Rabin Delott Florence Abrams Shalom Lincolnwood Boynton Beach"
@@ -4422,19 +4514,19 @@ function syncStats() {
         },
         {
           id: "harvey_delott",
-          row: 4, x: 8434, w: 218,
+          row: 4, x: 8684, w: 218,
           name: "Harvey & Herlene Delott",
           sub: "Sarah's Uncle & Aunt",
           status: "proven", branch: "delott",
           rel: "Gen +2 · Sarah's Paternal Uncle & Aunt (Michael Delott's Brother)",
-          detail: "Living; son of Jack & Marion (Rabin) Delott; married Herlene (Sklar) Delott (daughter of Harry & Alice Borkin Sklar, 1918–2003); parents of Hollee Meged (proven) and likely Genee Glazier & H. Kenneth Delott.",
-          sourceLabel: "Marion (2001) & Jack (2002) Delott Obits & Geni",
+          detail: "Living; son of Jack & Marion (Rabin) Delott; married Herlene (Sklar) Delott (daughter of Harry & Alice Borkin Sklar, 1918–2003); parents of Hollee Meged, Genee Glazier & H. Kenneth Delott.",
+          sourceLabel: "Marion (2001) & Jack (2002) Delott Obits & Karen Delott",
           sourceUrl: "https://legacy.suntimes.com/us/obituaries/chicagosuntimes/name/jack-delott-obituary?id=30187107",
-          search: "Harvey Herlene Sklar Delott Jack Marion Hollee Genee Kenneth uncle aunt"
+          search: "Harvey Herlene Sklar Delott DeLott Jack Marion Hollee Genee Kenneth uncle aunt"
         },
         {
           id: "ronald_delott",
-          row: 4, x: 8672, w: 186,
+          row: 4, x: 9010, w: 186,
           name: "Ronald \"Ron\" Delott",
           sub: "Sarah's Uncle",
           status: "proven", branch: "delott",
@@ -4442,11 +4534,11 @@ function syncStats() {
           detail: "Living; son of Jack & Marion (Rabin) Delott; Niles West High School Class of 1965.",
           sourceLabel: "Marion (2001) & Jack (2002) Delott Obits",
           sourceUrl: "https://legacy.suntimes.com/us/obituaries/chicagosuntimes/name/jack-delott-obituary?id=30187107",
-          search: "Ronald Ron Delott Jack Marion uncle Niles West"
+          search: "Ronald Ron Delott DeLott Jack Marion uncle Niles West"
         },
         {
           id: "gail_delott_rocca",
-          row: 4, x: 8878, w: 180,
+          row: 4, x: 9397, w: 180,
           name: "Gail (DeLott) Rocca",
           sub: "Sarah's Aunt",
           status: "proven", branch: "delott",
@@ -4748,31 +4840,31 @@ function syncStats() {
         },
         {
           id: "genee_delott_glazier",
-          row: 5, x: 8480, w: 142,
+          row: 5, x: 8748, w: 154,
           name: "Genee Glazier",
           sub: "m. Jordan · Cousin",
-          status: "likely", branch: "delott",
-          rel: "Gen +1 · Sarah's Paternal First Cousin (Likely Daughter of Harvey & Herlene Delott)",
-          detail: "Living; proven grandchild of Jack & Marion Delott (2001/2002 obits); likely daughter of Harvey & Herlene Delott; married Jordan Glazier.",
-          sourceLabel: "Marion (2001) & Jack (2002) Delott Obits",
+          status: "proven", branch: "delott",
+          rel: "Gen +1 · Sarah's Paternal First Cousin (Daughter of Harvey & Herlene Delott)",
+          detail: "Living; daughter of Harvey & Herlene (Sklar) Delott; married Jordan Glazier; parents of twins Saige & Chase Glazier and son Bode Glazier.",
+          sourceLabel: "Karen (Marks) Delott & Jack/Marion Delott Obits",
           sourceUrl: "https://legacy.suntimes.com/us/obituaries/chicagosuntimes/name/jack-delott-obituary?id=30187107",
-          search: "Genee Delott Glazier Jordan Harvey Herlene cousin"
+          search: "Genee Delott Glazier Jordan Saige Chase Bode Harvey Herlene cousin"
         },
         {
           id: "h_kenneth_delott",
-          row: 5, x: 8646, w: 170,
+          row: 5, x: 9137, w: 186,
           name: "H. Kenneth Delott",
-          sub: "m. Dawn · Cousin",
-          status: "likely", branch: "delott",
-          rel: "Gen +1 · Sarah's Paternal First Cousin (Likely Son of Harvey & Herlene Delott)",
-          detail: "Living; proven grandchild of Jack & Marion Delott (2001/2002 obits); likely son of Harvey & Herlene Delott; married Dawn; likely father of Sophia Delott.",
-          sourceLabel: "Marion (2001) & Jack (2002) Delott Obits",
+          sub: "Dawn / Kat · Cousin",
+          status: "proven", branch: "delott",
+          rel: "Gen +1 · Sarah's Paternal First Cousin (Son of Harvey & Herlene Delott)",
+          detail: "Living; son of Harvey & Herlene (Sklar) Delott. Married 1st Dawn (divorced; children Sophia 'Sophie' N. Delott [2001–2019] & Jack Delott); married 2nd Kat (Katerina? — 3 children, names unknown).",
+          sourceLabel: "Karen (Marks) Delott & Jack/Marion Delott Obits",
           sourceUrl: "https://legacy.suntimes.com/us/obituaries/chicagosuntimes/name/jack-delott-obituary?id=30187107",
-          search: "H Kenneth Delott Dawn Sophia Harvey Herlene cousin"
+          search: "H Kenneth Delott Dawn Kat Katerina Sophia Jack Harvey Herlene cousin"
         },
         {
           id: "adam_rocca",
-          row: 5, x: 8901, w: 134,
+          row: 5, x: 9420, w: 134,
           name: "Adam Rocca",
           sub: "Sarah's Cousin",
           status: "proven", branch: "delott",
@@ -5217,16 +5309,64 @@ function syncStats() {
           search: "Brielle Meged Hollee Ofer Delott cousin"
         },
         {
+          id: "saige_glazier",
+          row: 6, x: 8608, w: 134,
+          name: "Saige Glazier",
+          sub: "Genee's twin",
+          status: "proven", branch: "delott",
+          rel: "Gen 0 · Maxx's Maternal 2nd Cousin (Twin Child of Genee & Jordan Glazier)",
+          detail: "Living; twin of Chase Glazier; child of Genee (Delott) & Jordan Glazier; great-grandchild of Jack & Marion Delott.",
+          sourceLabel: "Karen (Marks) Delott (2026-12-12)",
+          sourceUrl: "",
+          search: "Saige Glazier twin Chase Bode Genee Jordan Delott cousin"
+        },
+        {
+          id: "chase_glazier",
+          row: 6, x: 8758, w: 134,
+          name: "Chase Glazier",
+          sub: "Genee's twin",
+          status: "proven", branch: "delott",
+          rel: "Gen 0 · Maxx's Maternal 2nd Cousin (Twin Child of Genee & Jordan Glazier)",
+          detail: "Living; twin of Saige Glazier; child of Genee (Delott) & Jordan Glazier; great-grandchild of Jack & Marion Delott.",
+          sourceLabel: "Karen (Marks) Delott (2026-12-12)",
+          sourceUrl: "",
+          search: "Chase Glazier twin Saige Bode Genee Jordan Delott cousin"
+        },
+        {
+          id: "bode_glazier",
+          row: 6, x: 8908, w: 134,
+          name: "Bode Glazier",
+          sub: "Genee's son",
+          status: "proven", branch: "delott",
+          rel: "Gen 0 · Maxx's Maternal 2nd Cousin (Son of Genee & Jordan Glazier)",
+          detail: "Living; son of Genee (Delott) & Jordan Glazier; brother of twins Saige & Chase Glazier; great-grandson of Jack & Marion Delott.",
+          sourceLabel: "Karen (Marks) Delott (2026-12-12)",
+          sourceUrl: "",
+          search: "Bode Glazier Saige Chase Genee Jordan Delott cousin"
+        },
+        {
           id: "sophia_delott",
-          row: 6, x: 8661, w: 140,
-          name: "Sophia Delott",
-          sub: "H. Kenneth's child",
-          status: "likely", branch: "delott",
-          rel: "Gen 0 · Maxx's Maternal 2nd Cousin (Likely Child of H. Kenneth & Dawn Delott)",
-          detail: "Living; proven great-granddaughter of Jack Delott (Dec 2002 Sun-Times obit); likely daughter of H. Kenneth & Dawn Delott.",
-          sourceLabel: "Chicago Sun-Times (Jack Delott Obit, Dec 11, 2002)",
-          sourceUrl: "https://legacy.suntimes.com/us/obituaries/chicagosuntimes/name/jack-delott-obituary?id=30187107",
-          search: "Sophia Delott H Kenneth Dawn Jack cousin"
+          row: 6, x: 9074, w: 162,
+          name: "Sophia N. Delott",
+          sub: "2001–2019 · Ken's dau.",
+          status: "proven", branch: "delott",
+          rel: "Gen 0 · Maxx's Maternal 2nd Cousin (Daughter of H. Kenneth & Dawn Delott)",
+          detail: "Sophia 'Sophie' N. Delott (Nov 8, 2001 – Jun 28, 2019, age 17); safety & only girl on Seminole HS Warhawks football team & enlisted U.S. Marine; killed by a drunk driver while cycling on Indian Rocks Causeway Bridge, FL; interred Memorial Park Cem., Skokie, IL.",
+          sourceLabel: "Weinstein & Piser / Dignity Memorial & FOX 13",
+          sourceUrl: "https://www.dignitymemorial.com/obituaries/wilmette-il/sophia-delott-8768534",
+          search: "Sophia Sophie N Delott H Kenneth Dawn Jack Seminole Marine cousin"
+        },
+        {
+          id: "jack_delott_kenneth",
+          row: 6, x: 9252, w: 134,
+          name: "Jack Delott",
+          sub: "Ken's son",
+          status: "proven", branch: "delott",
+          rel: "Gen 0 · Maxx's Maternal 2nd Cousin (Son of H. Kenneth & Dawn Delott)",
+          detail: "Living; son of H. Kenneth & Dawn Delott; brother of the late Sophia N. Delott (2001–2019); great-grandson of Jack & Marion Delott.",
+          sourceLabel: "Karen (Marks) Delott (2026-12-12)",
+          sourceUrl: "",
+          search: "Jack Delott H Kenneth Dawn Sophia cousin"
         },
 
         // --- ROW 7 (Gen -1: Next Generation / Great-Grandchildren) ---
@@ -5422,7 +5562,8 @@ function syncStats() {
         { parents: ['paula_novak'], children: ['dylan_ironside'], kind: 'proven' },
         { parents: ['robert_novak', 'sarah_novak'], children: ['maxwell_novak'], kind: 'focal' },
         { parents: ['hollee_delott_meged'], children: ['ilan_meged', 'oren_meged', 'brielle_meged'], kind: 'proven' },
-        { parents: ['h_kenneth_delott'], children: ['sophia_delott'], kind: 'likely' },
+        { parents: ['genee_delott_glazier'], children: ['saige_glazier', 'chase_glazier', 'bode_glazier'], kind: 'proven' },
+        { parents: ['h_kenneth_delott'], children: ['sophia_delott', 'jack_delott_kenneth'], kind: 'proven' },
         { parents: ['joshua_thenhaus'], children: ['leilah_thenhaus', 'jaidyn_thenhaus'], kind: 'proven' },
         { parents: ['dale_albaugh'], children: ['olivia_albaugh', 'tyler_albaugh'], kind: 'proven' },
         { parents: ['joseph_albaugh'], children: ['hayden_albaugh', 'ralen_albaugh', 'greenlee_albaugh', 'river_albaugh'], kind: 'proven' },
@@ -5607,7 +5748,7 @@ function syncStats() {
     guidesLayer.appendChild(patLabel);
 
     const matLabel = svgEl('text', {
-      x: 8431, y: 24, 'text-anchor': 'middle',
+      x: 8448, y: 24, 'text-anchor': 'middle',
       fill: 'var(--muted-foreground)', 'font-size': 13, 'font-weight': 700, 'letter-spacing': '0.08em'
     });
     matLabel.textContent = 'MATERNAL SIDE · DELOTT · RABIN · MARKS · STEELE · LEE';
@@ -5616,7 +5757,7 @@ function syncStats() {
     GEN_LABELS.forEach(function (g) {
       const y = ROW_Y[g.row];
       guidesLayer.appendChild(svgEl('line', {
-        x1: 118, y1: y + CARD_H / 2, x2: 9594, y2: y + CARD_H / 2,
+        x1: 118, y1: y + CARD_H / 2, x2: 9620, y2: y + CARD_H / 2,
         stroke: 'var(--border)', 'stroke-width': 1, opacity: 0.35
       }));
       const t1 = svgEl('text', {
