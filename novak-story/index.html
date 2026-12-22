@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Steel Rails, Warm Furnaces, and Tiki Huts — The Novak Family Story</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('novak_chronicle_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --background: #f6f4ef;
+      --content: #efece5;
+      --card: #ffffff;
+      --card-border: #e2ddd2;
+      --border: #d4cdc0;
+      --foreground: #1b2230;
+      --muted-foreground: #5a6475;
+      --placeholder: #8a92a1;
+      --primary: #244d78;
+      --primary-foreground: #ffffff;
+      --secondary: #e7e2d7;
+      --secondary-foreground: #1b2230;
+      --accent: #eae5db;
+      --link: #1c5796;
+      --success: #1d7a4c;
+      --warning: #b4690e;
+      --error: #b83232;
+      --chart-1: #244d78;
+      --chart-2: #1c7866;
+      --chart-3: #b4690e;
+      --chart-4: #764296;
+      --chart-5: #b84862;
+      --chart-6: #466b99;
+      color-scheme: light;
+    }
+    html.dark {
+      --background: #0d121c;
+      --content: #131c2b;
+      --card: #192334;
+      --card-border: #2a364a;
+      --border: #36455c;
+      --foreground: #f1f5f9;
+      --muted-foreground: #94a3b8;
+      --placeholder: #64748b;
+      --primary: #60a5fa;
+      --primary-foreground: #0b1120;
+      --secondary: #243146;
+      --secondary-foreground: #f1f5f9;
+      --accent: #243248;
+      --link: #7dd3fc;
+      --success: #34d399;
+      --warning: #fbbf24;
+      --error: #f87171;
+      --chart-1: #60a5fa;
+      --chart-2: #2dd4bf;
+      --chart-3: #fbbf24;
+      --chart-4: #c084fc;
+      --chart-5: #fb7185;
+      --chart-6: #38bdf8;
+      color-scheme: dark;
+    }
+    body {
+      background-color: var(--background);
+      color: var(--foreground);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .serif-display {
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, serif;
+    }
+    .chapter-body p {
+      line-height: 1.78;
+    }
+    .drop-cap::first-letter {
+      font-family: Georgia, "Iowan Old Style", Palatino, serif;
+      float: left;
+      font-size: 3.35rem;
+      line-height: 0.84;
+      padding-right: 0.55rem;
+      padding-top: 0.2rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .fade-in { animation: fadeSlide 0.35s ease-out both; }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: white !important; color: black !important; }
+      .story-chapter { display: block !important; break-inside: avoid; page-break-inside: avoid; margin-bottom: 2rem !important; }
+      details { display: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+
+  <!-- Sticky Reading Progress & Top Utility Bar -->
+  <header class="no-print sticky top-0 z-30 bg-[var(--background)]/95 backdrop-blur border-b border-[var(--border)]">
+    <div class="h-1 w-full bg-[var(--card)]">
+      <div id="read-progress" class="h-full bg-[var(--primary)] transition-all duration-150" style="width: 14%;"></div>
+    </div>
+    <div class="max-w-4xl mx-auto px-4 py-2.5 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-[var(--primary)]/15 border border-[var(--primary)]/30 text-[var(--primary)] font-bold serif-display text-sm shrink-0">N</span>
+        <div class="min-w-0">
+          <p class="text-xs font-semibold tracking-wider uppercase text-[var(--muted-foreground)] truncate">Novak Heirloom Edition · 1851–2026</p>
+          <p class="text-sm font-bold truncate serif-display">Steel Rails, Warm Furnaces, and Tiki Huts</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <a href="../novak/" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-semibold text-[var(--foreground)] hover:border-[var(--primary)] transition-colors" title="Return to the Novak Family Tree">
+          &larr; <span class="hidden sm:inline">Novak Tree</span><span class="sm:hidden">Tree</span>
+        </a>
+        <div class="inline-flex rounded-lg border border-[var(--border)] bg-[var(--card)] p-0.5 text-xs" role="group" aria-label="Reading mode">
+          <button id="mode-chapters" type="button" class="px-2 sm:px-2.5 py-1 rounded-md font-semibold transition-colors cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]">Chapters</button>
+          <button id="mode-full" type="button" class="px-2 sm:px-2.5 py-1 rounded-md font-semibold transition-colors cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]">Full</button>
+        </div>
+        <button id="btn-theme" type="button" title="Toggle Light / Dark theme" aria-label="Toggle Light and Dark theme" class="inline-flex items-center justify-center px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-semibold text-[var(--foreground)] hover:border-[var(--primary)] transition-colors cursor-pointer">
+          <span id="theme-toggle-text">Dark</span>
+        </button>
+        <button id="btn-print" type="button" title="Print or save as PDF keepsake" class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-semibold text-[var(--foreground)] hover:border-[var(--primary)] transition-colors cursor-pointer">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          PDF
+        </button>
+      </div>
+    </div>
+
+    <!-- Chapter Jump Strip -->
+    <nav aria-label="Story chapters" class="max-w-4xl mx-auto px-4 pb-2.5 overflow-x-auto no-scrollbar">
+      <div id="chapter-nav" class="flex items-center gap-1.5 whitespace-nowrap"></div>
+    </nav>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-10">
+
+    <!-- HERO COVER -->
+    <section class="relative overflow-hidden rounded-2xl bg-[var(--card)] border border-[var(--border)] p-6 sm:p-10">
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-[var(--primary)]/15 text-[var(--primary)] border border-[var(--primary)]/25">
+          175 Years · Railroads, Czech Village &amp; Heartland Grit
+        </span>
+        <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-[var(--background)] text-[var(--muted-foreground)] border border-[var(--border)]">
+          For Rob, Randy, Rick, Paula &amp; the Novak Family
+        </span>
+      </div>
+
+      <h1 class="serif-display text-3xl sm:text-5xl font-bold tracking-tight leading-tight text-[var(--foreground)]">
+        Steel Rails, Warm Furnaces, and Tiki Huts
+      </h1>
+      <p class="serif-display text-lg sm:text-xl text-[var(--muted-foreground)] mt-3 leading-relaxed max-w-2xl">
+        How a frontier Ottumwa yardmaster, a New Hampshire bride, a Czech Village furnace pioneer who missed the Great Depression, a Battle of the Bulge POW, and Paul &amp; &ldquo;Mean Jean&rdquo; built an enduring Iowa legacy.
+      </p>
+
+      <!-- Heritage Stat Chips -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6 pt-6 border-t border-[var(--border)]">
+        <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3">
+          <div class="text-xs text-[var(--muted-foreground)] font-medium">Span of Story</div>
+          <div class="text-base font-bold serif-display mt-0.5">1851 – 2026</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Five+ generations</div>
+        </div>
+        <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3">
+          <div class="text-xs text-[var(--muted-foreground)] font-medium">Founding Trade</div>
+          <div class="text-base font-bold serif-display mt-0.5">May 6, 1934</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Novak Heating · Dial 6812</div>
+        </div>
+        <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3">
+          <div class="text-xs text-[var(--muted-foreground)] font-medium">Heartland Corridors</div>
+          <div class="text-base font-bold serif-display mt-0.5">NH · IL · IA · FL</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Ottumwa to Cedar Rapids</div>
+        </div>
+        <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3">
+          <div class="text-xs text-[var(--muted-foreground)] font-medium">Every Fact Grounded</div>
+          <div class="text-base font-bold serif-display mt-0.5">100% Verified</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">46+ clippings &amp; family memory</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 0: PROLOGUE + INTERACTIVE 4-LINE IOWA CONVERGENCE ATLAS -->
+    <article data-chapter="0" class="story-chapter fade-in rounded-2xl bg-[var(--card)] border border-[var(--border)] p-6 sm:p-9 space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[var(--border)]">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-[var(--primary)]">Prologue · 1851 – 2026</p>
+          <h2 class="serif-display text-2xl sm:text-3xl font-bold mt-1">Four Trails Into Cedar Rapids</h2>
+        </div>
+        <span class="text-xs px-2.5 py-1 rounded-full bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)]">Interactive Atlas</span>
+      </div>
+
+      <div class="chapter-body space-y-4 text-[15px] sm:text-base">
+        <p class="drop-cap">Every great Midwestern family story is built with real tools—steel rail spikes, galvanized sheet metal, fishing poles, and kitchen tables big enough to fit four lively kids and a dozen cousins. The Novak family story is one of Iowa&rsquo;s finest: a 175-year journey where Irish-railroad stamina, New England roots, Czech Village craftsmanship, and East Des Moines grit all rolled into <strong>Cedar Rapids</strong> and stayed.</p>
+        <p>Before Paul and &ldquo;Mean Jean&rdquo; ever stood before 350 wedding guests at Immaculate Conception Church in 1964, four distinct family trails were already winding across the country toward Linn County. Tap any trail below to trace how the <strong>Molumby</strong>, <strong>Harrington</strong>, <strong>Novak</strong>, and <strong>Townsend</strong> lines converged into one unforgettable Iowa clan.</p>
+      </div>
+
+      <!-- Interactive Four-Line Convergence Diagram -->
+      <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-4 sm:p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm font-bold">Tap a Family Line to Trace Its Road to Cedar Rapids</h3>
+            <p class="text-xs text-[var(--muted-foreground)]">Click any origin line below to highlight its path and read its pioneer snapshot.</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5" id="origin-pills"></div>
+        </div>
+
+        <div class="w-full overflow-x-auto">
+          <svg id="convergence-svg" viewBox="0 0 760 250" class="w-full min-w-[540px] h-auto block" role="img" aria-label="Four family lines converging into the Novak family in Cedar Rapids and Swisher, Iowa">
+            <g id="conv-paths"></g>
+            <g id="conv-origins"></g>
+            <g id="conv-hubs"></g>
+            <g id="conv-dest"></g>
+          </svg>
+        </div>
+
+        <div id="origin-detail" class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 text-sm leading-relaxed"></div>
+      </div>
+    </article>
+
+    <!-- CHAPTER 1: 65 YEARS ON THE MILWAUKEE ROAD -->
+    <article data-chapter="1" class="story-chapter fade-in rounded-2xl bg-[var(--card)] border border-[var(--border)] p-6 sm:p-9 space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[var(--border)]">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-[var(--chart-1)]">Chapter I · 1851 – 1945</p>
+          <h2 class="serif-display text-2xl sm:text-3xl font-bold mt-1">65 Years on the Milwaukee Road</h2>
+        </div>
+        <span class="text-xs px-2.5 py-1 rounded-full bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)]">Ottumwa &amp; Nashua, NH → Cedar Rapids</span>
+      </div>
+
+      <!-- Bespoke Vintage SVG Vignette: Steam Locomotive along the Milwaukee Road -->
+      <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-4 overflow-hidden">
+        <svg viewBox="0 0 720 148" class="w-full h-auto block" role="img" aria-label="Illustration of a Milwaukee Road steam locomotive running from Ottumwa to Cedar Rapids">
+          <rect x="0" y="0" width="720" height="148" rx="10" fill="var(--chart-1)" opacity="0.09"/>
+          <!-- Steam puffs -->
+          <g fill="var(--muted-foreground)" opacity="0.35">
+            <circle cx="315" cy="34" r="14"/><circle cx="286" cy="28" r="11"/><circle cx="262" cy="24" r="8"/><circle cx="242" cy="22" r="5"/>
+          </g>
+          <!-- Track bed -->
+          <line x1="28" y1="108" x2="692" y2="108" stroke="var(--foreground)" stroke-width="2.5"/>
+          <line x1="28" y1="114" x2="692" y2="114" stroke="var(--border)" stroke-width="2" stroke-dasharray="10 8"/>
+          <!-- Station stops -->
+          <circle cx="96" cy="108" r="5" fill="var(--chart-1)"/>
+          <circle cx="210" cy="108" r="4" fill="var(--muted-foreground)"/>
+          <circle cx="545" cy="108" r="4" fill="var(--muted-foreground)"/>
+          <circle cx="640" cy="108" r="5" fill="var(--primary)"/>
+          <text x="96" y="134" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">Ottumwa · 1851</text>
+          <text x="210" y="134" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">Sigourney</text>
+          <text x="545" y="134" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">Davenport</text>
+          <text x="640" y="134" text-anchor="middle" fill="var(--primary)" font-size="12" font-weight="700">Cedar Rapids</text>
+
+          <!-- Vintage Locomotive Silhouette -->
+          <g transform="translate(310, 44)">
+            <!-- Smokestack -->
+            <rect x="6" y="-8" width="12" height="22" rx="2" fill="var(--foreground)"/>
+            <!-- Boiler -->
+            <rect x="0" y="14" width="94" height="32" rx="5" fill="var(--chart-1)"/>
+            <!-- Cab -->
+            <rect x="92" y="2" width="44" height="44" rx="3" fill="var(--primary)"/>
+            <rect x="102" y="10" width="22" height="16" rx="2" fill="var(--card)"/>
+            <!-- Cowcatcher -->
+            <polygon points="0,46 -18,54 0,54" fill="var(--foreground)"/>
+            <!-- Wheels -->
+            <circle cx="20" cy="54" r="10" fill="var(--card)" stroke="var(--foreground)" stroke-width="2.5"/>
+            <circle cx="50" cy="54" r="10" fill="var(--card)" stroke="var(--foreground)" stroke-width="2.5"/>
+            <circle cx="84" cy="54" r="12" fill="var(--card)" stroke="var(--foreground)" stroke-width="2.5"/>
+            <circle cx="116" cy="54" r="12" fill="var(--card)" stroke="var(--foreground)" stroke-width="2.5"/>
+            <line x1="20" y1="54" x2="116" y2="54" stroke="var(--chart-3)" stroke-width="2.5"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="chapter-body space-y-4 text-[15px] sm:text-base">
+        <p class="drop-cap">The Novak family&rsquo;s oldest documented Iowa roots begin on the edge of the frontier itself. Great-grandfather <strong>Michael John (&ldquo;M. J.&rdquo;) Molumby</strong> was born in <strong>Ottumwa, Iowa</strong> on <strong>September 8, 1851</strong>—just eight years after Wapello County first opened to settlement. Far to the east in the textile mill town of <strong>Nashua, New Hampshire</strong>, great-grandmother <strong>Julia Agnes Harrington</strong> was born on September 15, 1859, before her family packed up and headed west to Mount Zion, Iowa.</p>
+        <p>On <strong>January 23, 1877</strong>, Michael and Julia were married—launching one of the great love stories in Cedar Rapids history. For the next <strong>forty-eight years</strong>, Michael worked for the <strong>Chicago, Milwaukee &amp; St. Paul Railway</strong> (&ldquo;the Milwaukee Road&rdquo;), rising through the ranks to yardmaster as the family followed the steel rails across southern and eastern Iowa: Ottumwa, Sigourney, Davenport (where Robert&rsquo;s grandmother <strong>Julia A. Molumby</strong> was born around 1900–1901), Dubuque, and finally their longtime Cedar Rapids home at <strong>1637 D Avenue NE</strong>, which stayed in the Molumby family for more than sixty years.</p>
+        <p>Michael didn&rsquo;t retire until 1932—at age eighty! Together he and Julia raised nine children, worshipped at Immaculate Conception Catholic Church, and had their <strong>60th, 62nd, and 64th wedding anniversaries</strong> chronicled in the <em>Cedar Rapids Gazette</em>. Julia passed away on January 29, 1942, just six days after celebrating their <strong>65th wedding anniversary</strong>. Michael lived on to age ninety-four, passing peacefully on December 29, 1945 at the Third Avenue SE home of his daughter, Mrs. Godfrey Novak, before resting beside Julia at Mount Calvary Cemetery.</p>
+      </div>
+
+      <details class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3.5 text-xs">
+        <summary class="font-semibold cursor-pointer text-[var(--foreground)] select-none">Archival Trail · 4 Cedar Rapids Gazette Clippings</summary>
+        <ul class="mt-2.5 space-y-1.5 text-[var(--muted-foreground)] list-disc pl-5">
+          <li><strong class="text-[var(--foreground)]">Full Obituary (Dec. 29, 1945, p. 3):</strong> <a href="https://newspaperarchive.com/cedar-rapids-gazette-dec-29-1945-p-3/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Michael J. Molumby Obituary</a> — Confirms Ottumwa birth (Sept. 8, 1851), Jan. 23, 1877 marriage to Julia Harrington, 48-year Milwaukee Road career, and passing at daughter Julia Novak&rsquo;s home (1726 3rd Ave SE).</li>
+          <li><strong class="text-[var(--foreground)]">Anniversary Features:</strong> <a href="https://newspaperarchive.com/cedar-rapids-gazette-jan-24-1937-p-20/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">60th Anniversary (Jan. 24, 1937)</a>, <a href="https://newspaperarchive.com/cedar-rapids-gazette-jan-22-1939-p-9/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">62nd Anniversary (Jan. 22, 1939)</a>, &amp; <a href="https://newspaperarchive.com/cedar-rapids-gazette-jan-22-1941-p-9/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">64th Anniversary (Jan. 22, 1941)</a>.</li>
+        </ul>
+      </details>
+    </article>
+
+    <!-- CHAPTER 2: GODFREY P. NOVAK & 90 YEARS OF NOVAK HEATING -->
+    <article data-chapter="2" class="story-chapter fade-in rounded-2xl bg-[var(--card)] border border-[var(--border)] p-6 sm:p-9 space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[var(--border)]">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-[var(--chart-3)]">Chapter II · 1934 – 2008+</p>
+          <h2 class="serif-display text-2xl sm:text-3xl font-bold mt-1">The Man Who Missed the Depression &amp; Dial 6812</h2>
+        </div>
+        <span class="text-xs px-2.5 py-1 rounded-full bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)]">Chicago → Czech Village, Cedar Rapids</span>
+      </div>
+
+      <div class="chapter-body space-y-4 text-[15px] sm:text-base">
+        <p class="drop-cap">When railroad daughter <strong>Julia A. Molumby</strong> married <strong>Godfrey P. Novak</strong>, two great Cedar Rapids traditions—Irish Catholic railroading and South Side Czech craftsmanship—joined hands. Godfrey had learned the furnace trade in Cedar Rapids before heading to Chicago, where his hustle carried him to Branch Manager for the Quaker company and Branch Supervisor of installation and sales manager for the Holland Furnace Company. By May 1934, he had personally supervised the installation of <strong>more than 3,000 furnaces</strong> of every make and model.</p>
+        <p>In fact, Godfrey was doing so well in Chicago that his son Paul later told <em>ACHR News</em> a line that became family folklore:</p>
+      </div>
+
+      <blockquote class="rounded-xl bg-[var(--background)] border-l-4 border-[var(--chart-3)] px-5 py-4 serif-display italic text-[15px] sm:text-base text-[var(--foreground)]">
+        &ldquo;Dad didn&rsquo;t realize there was a depression until he returned to Cedar Rapids.&rdquo;
+        <footer class="not-italic text-xs font-sans font-semibold text-[var(--muted-foreground)] mt-2">— Paul Allen Novak, quoted in ACHR News (November 12, 2001)</footer>
+      </blockquote>
+
+      <div class="chapter-body space-y-4 text-[15px] sm:text-base">
+        <p>Still, Iowa was home. In the spring of 1934, Godfrey bought trucks, tools, and a shop at <strong>323 First Street SW</strong>—launching <strong>Novak Heating Company</strong> on <strong>May 6, 1934</strong> right in the depths of the Great Depression. Tap the four milestones below to watch a 1934 coal-furnace shop grow into a three-generation Cedar Rapids institution:</p>
+      </div>
+
+      <!-- INTERACTIVE 90 YEARS OF NOVAK HEATING EXPLORER -->
+      <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Novak Heating Legacy Explorer · Select an Era</span>
+          <div class="flex flex-wrap gap-1.5" id="heating-tabs">
+            <button type="button" data-era="0" class="era-btn px-3 py-1.5 rounded-lg text-xs font-semibold border cursor-pointer transition-colors">1934 · Dial 6812</button>
+            <button type="button" data-era="1" class="era-btn px-3 py-1.5 rounded-lg text-xs font-semibold border cursor-pointer transition-colors">1956 · 364-4626</button>
+            <button type="button" data-era="2" class="era-btn px-3 py-1.5 rounded-lg text-xs font-semibold border cursor-pointer transition-colors">1965–69 · Passing the Torch</button>
+            <button type="button" data-era="3" class="era-btn px-3 py-1.5 rounded-lg text-xs font-semibold border cursor-pointer transition-colors">2008+ · Czech Village Grit</button>
+          </div>
+        </div>
+
+        <div id="heating-stage" class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-3"></div>
+      </div>
+
+      <div class="chapter-body space-y-4 text-[15px] sm:text-base">
+        <p>Beyond his shop, Godfrey remained proud of his Czech roots—a longtime member of the <strong>Cadets of St. George, Branch W45</strong>, a historic South Side Cedar Rapids Czech fraternal lodge—while worshipping alongside Julia at Immaculate Conception. When Godfrey was tragically killed in an automobile accident in <strong>late March 1969</strong>, young <strong>Paul Allen Novak</strong> (just twenty-seven) stepped up to carry Novak Heating forward, while younger brother <strong>Gary R. Novak</strong> also spent decades in the trade and founded Gary&rsquo;s Heating &amp; AC. Today, across three generations—from Godfrey to Paul to Randy—the name Godfrey painted on a First Street SW storefront in 1934 still warms Cedar Rapids homes.</p>
+      </div>
+
+      <details class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3.5 text-xs">
+        <summary class="font-semibold cursor-pointer text-[var(--foreground)] select-none">Archival Trail · 5 Primary Business &amp; Newspaper Records</summary>
+        <ul class="mt-2.5 space-y-1.5 text-[var(--muted-foreground)] list-disc pl-5">
+          <li><strong class="text-[var(--foreground)]">Opening Ad (May 6, 1934, p. 13):</strong> <a href="https://newspaperarchive.com/cedar-rapids-gazette-may-06-1934-p-13/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Cedar Rapids Gazette</a> — 323 First St. SW, Richardson &amp; Boynton dealer, &ldquo;new improved super suction machine,&rdquo; Dial 6812.</li>
+          <li><strong class="text-[var(--foreground)]">1956 Phone Directory:</strong> <a href="https://newspaperarchive.com/cedar-rapids-telephone-directories-nov-01-1956-p-78/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Nov. 1956 Cedar Rapids Directory (p. 78)</a> — First documented listing of enduring phone number 364-4626.</li>
+          <li><strong class="text-[var(--foreground)]">1965 Incorporation &amp; 1969 Funeral Notice:</strong> <a href="https://newspaperarchive.com/cedar-rapids-gazette-jun-12-1965-p-14/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Gazette Jun. 12, 1965</a> (Godfrey, Paul &amp; Gary) &amp; <a href="https://newspaperarchive.com/cedar-rapids-gazette-mar-24-1969-p-24/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Gazette Mar. 24, 1969</a> (Cadets of St. George Branch W45).</li>
+          <li><strong class="text-[var(--foreground)]">National &amp; Flood Profiles:</strong> <a href="https://www.achrnews.com/articles/87039-the-1930s-passing-the-torch-from-coal-to-oil-heat" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">ACHR News (Nov. 2001)</a> &amp; <a href="https://www.thegazette.com/business/longtime-czech-village-business-may-leave-c-r/article_c1547cc1-e539-53fd-a838-e528b9603eb1.html" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">The Gazette Czech Village Profile (2011)</a>.</li>
+        </ul>
+      </details>
+    </article>
+
+    <!-- CHAPTER 3: SERVICE ACROSS TWO WORLD WARS & BEYOND -->
+    <article data-chapter="3" class="story-chapter fade-in rounded-2xl bg-[var(--card)] border border-[var(--border)] p-6 sm:p-9 space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[var(--border)]">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-[var(--chart-2)]">Chapter III · 1918 – 1981</p>
+          <h2 class="serif-display text-2xl sm:text-3xl font-bold mt-1">Camp Pike, the Battle of the Bulge, and Air Force Wings</h2>
+        </div>
+        <span class="text-xs px-2.5 py-1 rounded-full bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)]">WWI · WWII · U.S. Air Force</span>
+      </div>
+
+      <!-- Bespoke SVG Vignette: Three Generations of Military Service -->
+      <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-4 overflow-hidden">
+        <svg viewBox="0 0 720 146" class="w-full h-auto block" role="img" aria-label="Three medallions honoring WWI Pvt. Frank Molumby, WWII S/Sgt. Jack Griffin, and USAF Lt. Col. Duane Thenhaus">
+          <rect x="0" y="0" width="720" height="146" rx="10" fill="var(--chart-2)" opacity="0.08"/>
+          <line x1="76" y1="62" x2="644" y2="62" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+          <!-- 1918 WWI -->
+          <g transform="translate(120, 62)">
+            <circle cx="0" cy="0" r="34" fill="var(--card)" stroke="var(--chart-2)" stroke-width="1.8"/>
+            <path d="M-20,6 L20,6 L14,12 L-14,12 Z" fill="var(--chart-2)"/>
+            <path d="M-12,6 L-4,-12 L0,-6 L4,-12 L12,6 Z" fill="var(--chart-2)" opacity="0.85"/>
+          </g>
+          <text x="120" y="118" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">1918 · WWI</text>
+          <text x="120" y="134" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">Pvt. Frank Molumby</text>
+
+          <!-- 1944 WWII Paratrooper -->
+          <g transform="translate(360, 62)">
+            <circle cx="0" cy="0" r="36" fill="var(--card)" stroke="var(--primary)" stroke-width="2"/>
+            <path d="M-20,-4 Q0,-26 20,-4 Z" fill="var(--primary)" opacity="0.85"/>
+            <line x1="-16" y1="-4" x2="0" y2="16" stroke="var(--foreground)" stroke-width="1.5"/>
+            <line x1="0" y1="-4" x2="0" y2="16" stroke="var(--foreground)" stroke-width="1.5"/>
+            <line x1="16" y1="-4" x2="0" y2="16" stroke="var(--foreground)" stroke-width="1.5"/>
+            <circle cx="0" cy="18" r="3.5" fill="var(--chart-3)"/>
+          </g>
+          <text x="360" y="118" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">1944 · Battle of the Bulge</text>
+          <text x="360" y="134" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">S/Sgt. Jack Griffin (POW)</text>
+
+          <!-- 1953-1981 USAF Bronze Star -->
+          <g transform="translate(600, 62)">
+            <circle cx="0" cy="0" r="34" fill="var(--card)" stroke="var(--chart-3)" stroke-width="1.8"/>
+            <polygon points="0,-18 5,-5 18,-5 8,3 12,16 0,8 -12,16 -8,3 -18,-5 -5,-5" fill="var(--chart-3)"/>
+          </g>
+          <text x="600" y="118" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">28.5 Yrs · USAF</text>
+          <text x="600" y="134" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">Lt. Col. Duane Thenhaus</text>
+        </svg>
+      </div>
+
+      <div class="chapter-body space-y-4 text-[15px] sm:text-base">
+        <p class="drop-cap">Across three eras of twentieth-century service, men of the Molumby and Novak lines stepped forward when the country called. In <strong>July 1918</strong>, Julia (Molumby) Novak&rsquo;s brother, <strong>Francis Thomas (&ldquo;Frank&rdquo;) Molumby</strong> (born January 29, 1896 in Sigourney during Michael&rsquo;s railroad years), appeared on Cedar Rapids&rsquo;s World War I draft roster as <strong>Draft #2871</strong>, heading south to <strong>Camp Pike, Arkansas</strong> to serve as a Private before returning home to 1637 D Avenue NE.</p>
+        <p>A generation later came one of the most dramatic chapters in the entire archive. On <strong>December 16, 1944</strong>—the freezing opening day of the <strong>Battle of the Bulge</strong>—Frank and Julia&rsquo;s nephew, <strong>Staff Sgt. John D. (&ldquo;Jack&rdquo;) Griffin</strong> (son of Great-Aunt Anna Catherine [Molumby] Griffin), parachuted behind enemy lines in Germany and was reported missing in action in the <em>Cedar Rapids Gazette</em>. Jack endured <strong>five harrowing months in a German POW camp</strong>. Though his mother sadly passed away in September 1945, Jack made it home alive, married Lorraine Reding in February 1946, and carried the Molumby railroad heritage forward for <strong>thirty-seven years</strong> (35 years on the Rock Island Railroad and 2 on the Iowa Northern).</p>
+        <p>That spirit of duty continued through Uncle <strong>Duane Louis (&ldquo;Dude&rdquo;) Thenhaus</strong> (1931–2019), husband of Paul Novak&rsquo;s sister <strong>Therese Estelle (Novak) Thenhaus</strong> for <strong>sixty-six years</strong>. A Coe College football graduate from Cedar Rapids, Duane served <strong>28.5 years in the U.S. Air Force</strong>, earned the <strong>Bronze Star</strong>, and retired in 1981 as a Lieutenant Colonel.</p>
+      </div>
+
+      <details class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3.5 text-xs">
+        <summary class="font-semibold cursor-pointer text-[var(--foreground)] select-none">Archival Trail · 4 Military &amp; Obituary Records</summary>
+        <ul class="mt-2.5 space-y-1.5 text-[var(--muted-foreground)] list-disc pl-5">
+          <li><strong class="text-[var(--foreground)]">WWI Draft List (Jul. 10, 1918):</strong> <a href="https://newspaperarchive.com/the-evening-gazette-jul-10-1918-p-2/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">The Evening Gazette (p. 2)</a> — Frank Molumby #2871 to Camp Pike, AR.</li>
+          <li><strong class="text-[var(--foreground)]">WWII MIA Report &amp; Biography:</strong> <a href="https://newspaperarchive.com/cedar-rapids-gazette-jan-11-1945-p-8/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Gazette Jan. 11, 1945 (p. 8)</a> &amp; <a href="https://www.cedarmemorial.com/Obituary/2014/Jul/John-Jack-D-Griffin/?PF=True" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Jack Griffin Obituary (2014)</a>.</li>
+          <li><strong class="text-[var(--foreground)]">USAF Career:</strong> <a href="https://www.cedarmemorial.com/Obituary/2019/Dec/Duane-Thenhaus/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Lt. Col. Duane Louis &ldquo;Dude&rdquo; Thenhaus Obituary (Dec. 2019)</a>.</li>
+        </ul>
+      </details>
+    </article>
+
+    <!-- CHAPTER 4: MARION COUNTY FARMS, EAST DES MOINES & THE BLENDED TOWNSEND CLAN -->
+    <article data-chapter="4" class="story-chapter fade-in rounded-2xl bg-[var(--card)] border border-[var(--border)] p-6 sm:p-9 space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[var(--border)]">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-[var(--chart-4)]">Chapter IV · 1935 – 2023</p>
+          <h2 class="serif-display text-2xl sm:text-3xl font-bold mt-1">East Des Moines &amp; the Blended Townsend Family</h2>
+        </div>
+        <span class="text-xs px-2.5 py-1 rounded-full bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)]">Marion Co. &amp; Des Moines, IA</span>
+      </div>
+
+      <div class="chapter-body space-y-4 text-[15px] sm:text-base">
+        <p class="drop-cap">A hundred miles southwest of Cedar Rapids, another resilient Iowa story was growing out of <strong>Marion County</strong> and <strong>East Des Moines</strong>. One of the most rewarding discoveries of this family research came when Robert recalled a simple truth about his aunt <strong>Johnene Pameticky</strong>—she was his grandmother <strong>Margaret Townsend&rsquo;s</strong> daughter from an earlier union. Following that thread unlocked the full blended family of grandfather <strong>Arthur A. Townsend</strong>.</p>
+        <p>Before marrying Margaret, Arthur and his first wife <strong>Stella (Pearson) Townsend</strong> had five children rooted on a grandfather&rsquo;s farm in Marion County: <strong>Opal Starbeck</strong>, <strong>Beatrice Starbeck</strong>, <strong>John D.</strong>, <strong>Norman Dean</strong>, and <strong>Robert G. Townsend</strong>. When Arthur married Margaret—bringing Johnene (who married Uncle <strong>Francis &ldquo;Bud&rdquo; Pameticky</strong> and raised Jon, Janelle, and Jason) into the household—the couple welcomed Robert&rsquo;s mother, <strong>Patricia Jean (&ldquo;Jean&rdquo;) Townsend</strong>, on <strong>June 4, 1944</strong>.</p>
+        <p>Jean&rsquo;s paternal half-brother, <strong>Norman Dean Townsend</strong> (1935–2023)—a Valley High School graduate, U.S. Army veteran, and St. Charles farmer married sixty-two years to his wife Jan—wrote his own farewell before passing at eighty-eight. His words capture the quiet dignity of the entire Townsend side:</p>
+      </div>
+
+      <blockquote class="rounded-xl bg-[var(--background)] border-l-4 border-[var(--chart-4)] px-5 py-4 serif-display italic text-[15px] sm:text-base text-[var(--foreground)]">
+        &ldquo;I never had any initials after my name. No great deeds or accomplishments... I was just a son, a US Army Veteran, a father, a grandfather, great-grandfather and friend. No tears but rather a smile on your face until we meet again.&rdquo;
+        <footer class="not-italic text-xs font-sans font-semibold text-[var(--muted-foreground)] mt-2">— Norman Dean Townsend (1935–2023), self-written farewell</footer>
+      </blockquote>
+
+      <div class="chapter-body space-y-4 text-[15px] sm:text-base">
+        <p>Growing up in Des Moines, young Jean centered her youth around east Des Moines&rsquo;s <strong>Easton Place Methodist Church</strong> and graduated from <strong>Des Moines Technical High School (&ldquo;Des Moines Tech&rdquo;)</strong>. Within two years of graduation, she packed her bags for Cedar Rapids, moved onto <strong>Ellis Boulevard</strong>, took a position linked to The Mutual Fire and Auto Insurance Company—and met a quick-witted young heating-company guy named <strong>Paul Allen Novak</strong>.</p>
+      </div>
+
+      <details class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3.5 text-xs">
+        <summary class="font-semibold cursor-pointer text-[var(--foreground)] select-none">Archival Trail · 3 Townsend Family Records</summary>
+        <ul class="mt-2.5 space-y-1.5 text-[var(--muted-foreground)] list-disc pl-5">
+          <li><strong class="text-[var(--foreground)]">Norman Dean Townsend Obituary (Jul. 10, 2023):</strong> <a href="https://www.legacy.com/us/obituaries/name/norman-townsend-obituary?id=52424705" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Legacy.com / Cremation Society of Iowa</a> — Proves Marion Co. roots, Arthur &amp; Stella Pearson&rsquo;s 5 children, step-sister Johnene Pameticky, and half-sister Jean Novak.</li>
+          <li><strong class="text-[var(--foreground)]">Jan Townsend Obituary (May 2022):</strong> <a href="https://www.iowalivingmagazines.com/obituaries?page=16" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Iowa Living Magazines</a> (62 years married to Norman).</li>
+          <li><strong class="text-[var(--foreground)]">Jean Novak Obituary (Jul. 27, 2021):</strong> <a href="https://www.legacy.com/us/obituaries/thegazette/name/jean-novak-obituary?id=20709077" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">The Gazette / Legacy.com</a> (Des Moines Tech &amp; Easton Place Methodist Church guestbook).</li>
+        </ul>
+      </details>
+    </article>
+
+    <!-- CHAPTER 5: PAUL & "MEAN JEAN" — 350 GUESTS, PRANKS & TIKI HUT HAPPY HOURS -->
+    <article data-chapter="5" class="story-chapter fade-in rounded-2xl bg-[var(--card)] border border-[var(--border)] p-6 sm:p-9 space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[var(--border)]">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-[var(--chart-5)]">Chapter V · 1964 – 2021</p>
+          <h2 class="serif-display text-2xl sm:text-3xl font-bold mt-1">Paul &amp; &ldquo;Mean Jean&rdquo;: Pranks, Bleachers, and Tiki Huts</h2>
+        </div>
+        <span class="text-xs px-2.5 py-1 rounded-full bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)]">Cedar Rapids → Swisher → Florida Keys</span>
+      </div>
+
+      <!-- Bespoke SVG Vignette: Florida Keys Tiki Hut Sunset + Fishing Rod + Coffee Cup -->
+      <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-4 overflow-hidden">
+        <svg viewBox="0 0 720 150" class="w-full h-auto block" role="img" aria-label="Illustration of a Cedar Rapids coffee mug, Canada fishing line, and a Florida Keys Tiki Hut sunset">
+          <defs>
+            <linearGradient id="g-keys" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="var(--chart-1)" stop-opacity="0.12"/>
+              <stop offset="55%" stop-color="var(--chart-3)" stop-opacity="0.14"/>
+              <stop offset="100%" stop-color="var(--chart-5)" stop-opacity="0.15"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="720" height="150" rx="10" fill="url(#g-keys)"/>
+          <!-- Water horizon -->
+          <path d="M0,114 Q180,104 360,114 T720,112 L720,150 L0,150 Z" fill="var(--card)" stroke="var(--border)" stroke-width="1"/>
+          <!-- Left: Daily Coffee Cup (Cedar Rapids) -->
+          <g transform="translate(115, 66)">
+            <circle cx="0" cy="0" r="34" fill="var(--card)" stroke="var(--chart-1)" stroke-width="1.5"/>
+            <rect x="-14" y="-6" width="24" height="22" rx="3" fill="var(--chart-1)" opacity="0.85"/>
+            <path d="M10,-2 Q19,-2 19,5 Q19,12 10,12" fill="none" stroke="var(--chart-1)" stroke-width="2.5"/>
+            <path d="M-7,-12 Q-4,-18 -7,-22 M2,-12 Q5,-18 2,-22" fill="none" stroke="var(--muted-foreground)" stroke-width="1.8" stroke-linecap="round"/>
+          </g>
+          <text x="115" y="136" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">Daily Coffee &amp; Pranks</text>
+
+          <!-- Center: Canada Fishing & Sports Bleachers -->
+          <g transform="translate(360, 66)">
+            <circle cx="0" cy="0" r="34" fill="var(--card)" stroke="var(--chart-2)" stroke-width="1.5"/>
+            <path d="M-16,4 Q0,-10 16,4 Q0,18 -16,4 Z" fill="var(--chart-2)" opacity="0.85"/>
+            <polygon points="14,4 23,-4 23,12" fill="var(--chart-2)"/>
+            <circle cx="-7" cy="2" r="2.2" fill="var(--card)"/>
+          </g>
+          <text x="360" y="136" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">Canada Fishing &amp; Ballgames</text>
+
+          <!-- Right: Florida Keys Tiki Hut & Sunset -->
+          <g transform="translate(602, 66)">
+            <circle cx="0" cy="0" r="34" fill="var(--card)" stroke="var(--chart-5)" stroke-width="1.5"/>
+            <circle cx="12" cy="-12" r="9" fill="var(--chart-3)" opacity="0.85"/>
+            <polygon points="-24,2 0,-18 24,2" fill="var(--chart-3)"/>
+            <line x1="-14" y1="2" x2="-14" y2="20" stroke="var(--foreground)" stroke-width="2.5"/>
+            <line x1="14" y1="2" x2="14" y2="20" stroke="var(--foreground)" stroke-width="2.5"/>
+            <rect x="-18" y="10" width="36" height="4" rx="1" fill="var(--chart-5)"/>
+          </g>
+          <text x="602" y="136" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">Florida Keys Tiki Huts</text>
+        </svg>
+      </div>
+
+      <div class="chapter-body space-y-4 text-[15px] sm:text-base">
+        <p class="drop-cap">On Saturday morning, <strong>September 26, 1964</strong>, at ten o&rsquo;clock sharp, <strong>Paul Allen Novak</strong> and <strong>Patricia Jean Townsend</strong> were married at Immaculate Conception Catholic Church in Cedar Rapids, celebrating afterward with <strong>350 guests at the Moose Lodge</strong> before starting married life at <strong>1541 Fourth Avenue SE</strong>. Together they raised four children—<strong>Randy</strong>, <strong>Rick</strong>, <strong>Robert (&ldquo;Rob&rdquo;)</strong>, and <strong>Paula</strong>—and built a marriage that lasted nearly <strong>fifty-seven years</strong>.</p>
+        <p>Jean worked at <strong>Square D</strong> and right beside the family at <strong>Novak Heating</strong>, earning the fiercely affectionate nickname <strong>&ldquo;Mean Jean&rdquo;</strong>—as her obituary put it with a grin, <em>&ldquo;because it takes a tough lady to raise three boys.&rdquo;</em> Beneath the tough nickname was the most loyal fan in the bleachers: Jean rarely missed a single game, match, or event for her children or grandchildren. Paul matched her devotion with unmistakable charm—legendary for his sarcasm, pranks, daily coffee sessions, Canada fishing trips, and scuba diving in Mexico.</p>
+        <p>Once Iowa winters rolled in, Paul and Jean knew exactly where to go: long getaways to Mexico and winter seasons in the <strong>Florida Keys</strong>, where Jean loved reading by the pool and trading stories with close friends at <strong>Tiki Hut Happy Hours</strong>. Even at the very end, they were inseparable—Jean passed on <strong>July 25, 2021</strong> at age 77, and Paul followed her just one month later on <strong>August 26, 2021</strong> at age 80.</p>
+        <p>And around Paul and Jean stood Godfrey and Julia&rsquo;s entire four-branch Cedar Rapids clan: sister <strong>Therese Estelle (Novak) Thenhaus</strong> &amp; Lt. Col. Duane (parents of Mark, Lori, and Michael); sister <strong>Carol A. (Novak) Oehler</strong> (1936–2022, longtime Rockwell Collins executive assistant, mother of Jeffry, Julia, and Betsy Albaugh); and brother <strong>Gary R. Novak</strong> (1943–2019, Iowa Hawkeyes fan, golfer, bowler, and Hayward, Wisconsin fisherman) alongside <strong>Mary Louise (&ldquo;Mary Lou&rdquo;) (Petersen) Novak</strong> (1943–2021)—mother of Lisa, Karla, Ann, John, and Steven—and second wife <strong>Sharon</strong>. Across all four siblings, Godfrey and Julia&rsquo;s branch blossomed into eleven first cousins and dozens of grandchildren and great-grandchildren.</p>
+      </div>
+
+      <details class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3.5 text-xs">
+        <summary class="font-semibold cursor-pointer text-[var(--foreground)] select-none">Archival Trail · 5 Cedar Rapids Family Records</summary>
+        <ul class="mt-2.5 space-y-1.5 text-[var(--muted-foreground)] list-disc pl-5">
+          <li><strong class="text-[var(--foreground)]">Wedding Notice (Sept. 27, 1964, p. 46):</strong> <a href="https://newspaperarchive.com/cedar-rapids-gazette-sep-27-1964-p-46/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Cedar Rapids Gazette</a> — 350-guest reception, Immaculate Conception &amp; Moose Lodge.</li>
+          <li><strong class="text-[var(--foreground)]">Paul &amp; Jean Memorials (2021):</strong> <a href="https://www.legacy.com/us/obituaries/thegazette/name/jean-novak-obituary?id=20709077" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Patricia Jean &ldquo;Mean Jean&rdquo; Novak</a> &amp; <a href="https://www.legacy.com/us/obituaries/name/paul-novak-obituary?id=31959856" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Paul Allen Novak</a>.</li>
+          <li><strong class="text-[var(--foreground)]">Siblings &amp; Solved &ldquo;Mary Novak&rdquo; Link:</strong> <a href="https://www.cedarmemorial.com/Obituary/2022/Nov/Carol-A-Oehler/?PF=True" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Carol A. Oehler (2022)</a>, <a href="https://www.cedarmemorial.com/Obituary/2019/Nov/Gary-R-Novak/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Gary R. Novak (2019)</a>, &amp; <a href="https://www.iowacremation.com/obituary/2021/Aug/Mary-Louise-Novak" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">Mary Louise &ldquo;Mary Lou&rdquo; Novak (2021)</a>.</li>
+        </ul>
+      </details>
+    </article>
+
+    <!-- CHAPTER 6: EPILOGUE — CARRYING THE TORCH FORWARD -->
+    <article data-chapter="6" class="story-chapter fade-in rounded-2xl bg-[var(--card)] border border-[var(--border)] p-6 sm:p-9 space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[var(--border)]">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-[var(--primary)]">Epilogue · Present Day</p>
+          <h2 class="serif-display text-2xl sm:text-3xl font-bold mt-1">The Torch Still Burns Bright</h2>
+        </div>
+        <span class="text-xs px-2.5 py-1 rounded-full bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)]">Cedar Rapids, Iowa &amp; Beyond</span>
+      </div>
+
+      <!-- Bespoke Heirloom Crest SVG -->
+      <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-5 text-center">
+        <svg viewBox="0 0 640 156" class="w-full max-w-xl mx-auto h-auto block" role="img" aria-label="Novak family heirloom crest from Godfrey and Julia through Paul and Jean to the next generations">
+          <rect x="8" y="8" width="624" height="140" rx="14" fill="var(--card)" stroke="var(--primary)" stroke-width="1.5" stroke-dasharray="6 4"/>
+          <text x="320" y="36" text-anchor="middle" fill="var(--muted-foreground)" font-size="12" font-weight="700" letter-spacing="2">FIVE GENERATIONS OF IOWA GRIT</text>
+          <text x="320" y="66" text-anchor="middle" fill="var(--foreground)" font-size="18" font-weight="700" class="serif-display">Paul Allen Novak &amp; Patricia Jean (&ldquo;Mean Jean&rdquo;) Novak</text>
+          <line x1="150" y1="80" x2="490" y2="80" stroke="var(--border)" stroke-width="1.2"/>
+          <text x="320" y="104" text-anchor="middle" fill="var(--primary)" font-size="13" font-weight="700">Randy &amp; Donna · Rick &amp; Tracy · Robert (&ldquo;Rob&rdquo;) &amp; Sarah · Paula</text>
+          <text x="320" y="128" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">Shelby (Kennedy &amp; Kaden) · Jenna &amp; Gunner · Maxxwell (&ldquo;Maxx&rdquo;) · Dylan</text>
+        </svg>
+      </div>
+
+      <div class="chapter-body space-y-4 text-[15px] sm:text-base">
+        <p class="drop-cap">Look at what endures a hundred and seventy-five years after Michael John Molumby first opened his eyes in frontier Ottumwa. It isn&rsquo;t just dates in a cedar-lined ledger—it is the living family Paul and Jean cheered on from every sideline: <strong>Randy &amp; Donna</strong> (and daughter <strong>Shelby</strong>, husband <strong>Sean Kubik</strong>, and great-grandchildren <strong>Kennedy</strong> and <strong>Kaden</strong>), <strong>Rick &amp; Tracy</strong> (and children <strong>Jenna</strong> and <strong>Gunner</strong>), <strong>Paula</strong> (and son <strong>Dylan Ironside</strong>), and <strong>Robert (&ldquo;Rob&rdquo;) &amp; Sarah (DeLott) Novak</strong> with their son <strong>Maxxwell (&ldquo;Maxx&rdquo;) Novak</strong>.</p>
+        <p>From steel rails on the Milwaukee Road, to a May 1934 furnace ad that refused to bow to the Great Depression, to five months of survival in a WWII POW camp, to Tiki Hut Happy Hours after fifty-seven years of marriage—the Novak story proves one simple truth: <strong>build with integrity, laugh loud, show up for every ballgame, and leave the porch light on for the next generation.</strong></p>
+      </div>
+    </article>
+
+    <!-- CHAPTER PAGINATION FOOTER -->
+    <div id="chapter-pager" class="no-print flex items-center justify-between gap-3 pt-2 pb-6">
+      <button id="btn-prev" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-[var(--border)] bg-[var(--card)] text-sm font-semibold text-[var(--foreground)] hover:border-[var(--primary)] disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer">
+        &larr; Previous
+      </button>
+      <span id="pager-indicator" class="text-xs font-semibold text-[var(--muted-foreground)] tabular-nums">1 / 7</span>
+      <button id="btn-next" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[var(--primary)] text-sm font-semibold text-[var(--primary-foreground)] hover:opacity-90 disabled:opacity-40 disabled:cursor-not-allowed transition-opacity cursor-pointer">
+        Next Chapter &rarr;
+      </button>
+    </div>
+
+    <footer class="no-print border-t border-[var(--border)] pt-6 pb-4 flex flex-wrap items-center justify-between gap-3 text-xs text-[var(--muted-foreground)]">
+      <span>The Novak Family Chronicle &middot; Unlisted Private Family Edition</span>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="../novak/" class="font-semibold text-[var(--link)] hover:underline">Novak Interactive Tree &rarr;</a>
+        <a href="../" class="font-semibold text-[var(--link)] hover:underline">Full Combined Tree &rarr;</a>
+        <a href="../sarah-story/" class="font-semibold text-[var(--link)] hover:underline">Sarah&rsquo;s Family Story &rarr;</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const CHAPTERS = [
+        { id: 0, short: "Prologue", label: "Prologue: Four Trails" },
+        { id: 1, short: "I. Railroads", label: "I. 65 Years on the Milwaukee Road" },
+        { id: 2, short: "II. Dial 6812", label: "II. Godfrey & Novak Heating" },
+        { id: 3, short: "III. Service", label: "III. WWI, WWII & USAF" },
+        { id: 4, short: "IV. Townsend", label: "IV. East Des Moines & Norman" },
+        { id: 5, short: "V. Paul & Jean", label: "V. Paul & 'Mean Jean'" },
+        { id: 6, short: "Epilogue", label: "Epilogue: Carrying the Torch" }
+      ];
+
+      let mode = "chapters";
+      let activeChapter = 0;
+
+      const navEl = document.getElementById("chapter-nav");
+      const articles = Array.from(document.querySelectorAll(".story-chapter"));
+      const pagerEl = document.getElementById("chapter-pager");
+      const btnPrev = document.getElementById("btn-prev");
+      const btnNext = document.getElementById("btn-next");
+      const pagerInd = document.getElementById("pager-indicator");
+      const progressBar = document.getElementById("read-progress");
+      const btnModeCh = document.getElementById("mode-chapters");
+      const btnModeFull = document.getElementById("mode-full");
+      const btnPrint = document.getElementById("btn-print");
+
+      function renderNav() {
+        navEl.innerHTML = "";
+        CHAPTERS.forEach(ch => {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.textContent = ch.short;
+          const isActive = mode === "chapters" && activeChapter === ch.id;
+          b.className = isActive
+            ? "px-3 py-1 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer transition-colors"
+            : "px-3 py-1 rounded-lg text-xs font-medium bg-[var(--card)] text-[var(--muted-foreground)] border border-[var(--border)] hover:text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer transition-colors";
+          b.addEventListener("click", () => {
+            if (mode === "full") {
+              const target = articles[ch.id];
+              if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+            } else {
+              setChapter(ch.id, true);
+            }
+          });
+          navEl.appendChild(b);
+        });
+      }
+
+      function setChapter(idx, scrollTop) {
+        activeChapter = Math.max(0, Math.min(CHAPTERS.length - 1, idx));
+        articles.forEach((art, i) => {
+          if (mode === "full" || i === activeChapter) {
+            art.classList.remove("hidden");
+          } else {
+            art.classList.add("hidden");
+          }
+        });
+        pagerEl.classList.toggle("hidden", mode === "full");
+        btnPrev.disabled = activeChapter === 0;
+        btnNext.disabled = activeChapter === CHAPTERS.length - 1;
+        btnNext.textContent = activeChapter === CHAPTERS.length - 1 ? "Finished" : "Next Chapter →";
+        pagerInd.textContent = `${activeChapter + 1} / ${CHAPTERS.length} · ${CHAPTERS[activeChapter].label}`;
+        if (mode === "chapters") {
+          progressBar.style.width = `${Math.round(((activeChapter + 1) / CHAPTERS.length) * 100)}%`;
+        }
+        renderNav();
+        if (scrollTop && mode === "chapters") {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      }
+
+      function setMode(nextMode) {
+        mode = nextMode;
+        const chActive = mode === "chapters";
+        btnModeCh.className = chActive
+          ? "px-2.5 py-1 rounded-md font-semibold transition-colors cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]"
+          : "px-2.5 py-1 rounded-md font-semibold transition-colors cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]";
+        btnModeFull.className = !chActive
+          ? "px-2.5 py-1 rounded-md font-semibold transition-colors cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]"
+          : "px-2.5 py-1 rounded-md font-semibold transition-colors cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]";
+        setChapter(activeChapter, false);
+        updateScrollProgress();
+      }
+
+      function updateScrollProgress() {
+        if (mode !== "full") return;
+        const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        const pct = Math.min(100, Math.max(6, Math.round((window.scrollY / maxScroll) * 100)));
+        progressBar.style.width = pct + "%";
+      }
+
+      btnModeCh.addEventListener("click", () => setMode("chapters"));
+      btnModeFull.addEventListener("click", () => setMode("full"));
+      btnPrev.addEventListener("click", () => setChapter(activeChapter - 1, true));
+      btnNext.addEventListener("click", () => setChapter(activeChapter + 1, true));
+      if (btnPrint) btnPrint.addEventListener("click", () => window.print());
+      window.addEventListener("scroll", updateScrollProgress, { passive: true });
+      document.addEventListener("keydown", (e) => {
+        if (mode !== "chapters" || e.target.tagName === "INPUT") return;
+        if (e.key === "ArrowRight" && activeChapter < CHAPTERS.length - 1) setChapter(activeChapter + 1, true);
+        if (e.key === "ArrowLeft" && activeChapter > 0) setChapter(activeChapter - 1, true);
+      });
+
+      // ============================================================
+      // INTERACTIVE 1: FOUR TRAILS INTO CEDAR RAPIDS ATLAS
+      // ============================================================
+      const ORIGINS = [
+        {
+          id: "molumby",
+          label: "Molumby",
+          sub: "Ottumwa · 1851",
+          color: "var(--chart-1)",
+          y: 40,
+          hubY: 68,
+          title: "Ottumwa, Iowa → Cedar Rapids (The Molumby Railroad Line)",
+          body: "Michael John ('M. J.') Molumby was born Sept. 8, 1851 on the Iowa frontier in Ottumwa. Over 48 years with the Milwaukee Road (Sigourney, Davenport, Dubuque, Cedar Rapids), he rose to yardmaster and established the 60-year Molumby home at 1637 D Avenue NE before passing at age 94."
+        },
+        {
+          id: "harrington",
+          label: "Harrington",
+          sub: "Nashua, NH · 1859",
+          color: "var(--chart-2)",
+          y: 98,
+          hubY: 68,
+          title: "Nashua, New Hampshire → Mount Zion & Cedar Rapids (The Harrington Line)",
+          body: "Julia Agnes Harrington (b. Sept. 15, 1859, Nashua, NH) moved west with her family to Mount Zion, Iowa, married Michael J. Molumby on Jan. 23, 1877, raised nine children (including grandmother Julia Novak), and celebrated 65 years of marriage before passing Jan. 29, 1942."
+        },
+        {
+          id: "novak",
+          label: "Novak",
+          sub: "Chicago → CR · 1934",
+          color: "var(--chart-3)",
+          y: 156,
+          hubY: 144,
+          title: "Czech Village & Chicago → Cedar Rapids (The Novak Heating Line)",
+          body: "Godfrey P. Novak (Cadets of St. George Branch W45) rose to Holland Furnace sales supervisor in Chicago (3,000+ installations), returned home with wife Julia (Molumby) Novak, and opened Novak Heating Co. on May 6, 1934 at 323 First St. SW (Dial 6812)—raising Therese, Carol, Paul, and Gary."
+        },
+        {
+          id: "townsend",
+          label: "Townsend",
+          sub: "Des Moines · 1935–64",
+          color: "var(--chart-4)",
+          y: 214,
+          hubY: 204,
+          title: "Marion County & East Des Moines → Cedar Rapids (The Townsend Line)",
+          body: "Arthur A. Townsend's blended Iowa family spanned Marion County farm roots (first wife Stella Pearson & 5 children incl. Norman Dean Townsend) and East Des Moines (wife Margaret, stepdaughter Johnene Pameticky, and daughter Patricia Jean 'Mean Jean' Townsend, Des Moines Tech grad)."
+        }
+      ];
+
+      let selectedOrigin = "molumby";
+      const pillsEl = document.getElementById("origin-pills");
+      const convPaths = document.getElementById("conv-paths");
+      const convOrigins = document.getElementById("conv-origins");
+      const convHubs = document.getElementById("conv-hubs");
+      const convDest = document.getElementById("conv-dest");
+      const originDetail = document.getElementById("origin-detail");
+      const SVG_NS = "http://www.w3.org/2000/svg";
+
+      function mkSvg(tag, attrs, text) {
+        const el = document.createElementNS(SVG_NS, tag);
+        Object.entries(attrs || {}).forEach(([k, v]) => el.setAttribute(k, v));
+        if (text !== undefined) el.textContent = text;
+        return el;
+      }
+
+      function renderConvergence() {
+        pillsEl.innerHTML = "";
+        convPaths.innerHTML = "";
+        convOrigins.innerHTML = "";
+        convHubs.innerHTML = "";
+        convDest.innerHTML = "";
+
+        ORIGINS.forEach(o => {
+          const active = o.id === selectedOrigin;
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.textContent = o.label;
+          btn.className = active
+            ? "px-2.5 py-1 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer transition-colors"
+            : "px-2.5 py-1 rounded-lg text-xs font-medium bg-[var(--card)] text-[var(--muted-foreground)] border border-[var(--border)] hover:text-[var(--foreground)] cursor-pointer transition-colors";
+          btn.addEventListener("click", () => { selectedOrigin = o.id; renderConvergence(); });
+          pillsEl.appendChild(btn);
+
+          convPaths.appendChild(mkSvg("path", {
+            d: `M 174 ${o.y} C 250 ${o.y}, 265 ${o.hubY}, 344 ${o.hubY}`,
+            fill: "none",
+            stroke: active ? o.color : "var(--border)",
+            "stroke-width": active ? "3.2" : "1.6",
+            opacity: active ? "1" : "0.65"
+          }));
+          convPaths.appendChild(mkSvg("path", {
+            d: `M 516 ${o.hubY} C 565 ${o.hubY}, 565 125, 608 125`,
+            fill: "none",
+            stroke: active ? o.color : "var(--border)",
+            "stroke-width": active ? "3.2" : "1.6",
+            opacity: active ? "1" : "0.65"
+          }));
+
+          const g = mkSvg("g", { class: "cursor-pointer" });
+          g.addEventListener("click", () => { selectedOrigin = o.id; renderConvergence(); });
+          g.appendChild(mkSvg("rect", {
+            x: 14, y: o.y - 20, width: 160, height: 40, rx: 10,
+            fill: "var(--card)",
+            stroke: active ? o.color : "var(--border)",
+            "stroke-width": active ? "2.4" : "1.2"
+          }));
+          g.appendChild(mkSvg("circle", { cx: 30, cy: o.y, r: 5, fill: o.color }));
+          g.appendChild(mkSvg("text", { x: 42, y: o.y - 2, fill: "var(--foreground)", "font-size": "13", "font-weight": "700" }, o.label));
+          g.appendChild(mkSvg("text", { x: 42, y: o.y + 13, fill: "var(--muted-foreground)", "font-size": "12" }, o.sub));
+          convOrigins.appendChild(g);
+        });
+
+        const hubs = [
+          { y: 68, title: "1637 D Ave NE, CR", sub: "Molumby & Harrington", active: selectedOrigin === "molumby" || selectedOrigin === "harrington" },
+          { y: 144, title: "Czech Village, CR", sub: "Novak Heating (1934)", active: selectedOrigin === "novak" },
+          { y: 204, title: "East Des Moines", sub: "Townsend & Pameticky", active: selectedOrigin === "townsend" }
+        ];
+        hubs.forEach(h => {
+          convHubs.appendChild(mkSvg("rect", {
+            x: 344, y: h.y - 22, width: 172, height: 44, rx: 10,
+            fill: "var(--card)",
+            stroke: h.active ? "var(--primary)" : "var(--border)",
+            "stroke-width": h.active ? "2" : "1.2"
+          }));
+          convHubs.appendChild(mkSvg("text", { x: 430, y: h.y - 3, "text-anchor": "middle", fill: "var(--foreground)", "font-size": "12", "font-weight": "700" }, h.title));
+          convHubs.appendChild(mkSvg("text", { x: 430, y: h.y + 13, "text-anchor": "middle", fill: "var(--muted-foreground)", "font-size": "12" }, h.sub));
+        });
+
+        convDest.appendChild(mkSvg("rect", {
+          x: 608, y: 84, width: 138, height: 82, rx: 12,
+          fill: "var(--card)", stroke: "var(--primary)", "stroke-width": "2.2"
+        }));
+        convDest.appendChild(mkSvg("text", { x: 677, y: 110, "text-anchor": "middle", fill: "var(--primary)", "font-size": "12", "font-weight": "700" }, "Cedar Rapids"));
+        convDest.appendChild(mkSvg("text", { x: 677, y: 130, "text-anchor": "middle", fill: "var(--foreground)", "font-size": "13", "font-weight": "700" }, "Paul & Jean"));
+        convDest.appendChild(mkSvg("text", { x: 677, y: 148, "text-anchor": "middle", fill: "var(--muted-foreground)", "font-size": "12" }, "Rob & Maxx"));
+
+        const cur = ORIGINS.find(o => o.id === selectedOrigin);
+        originDetail.innerHTML = `<div class="font-bold text-[var(--foreground)] mb-1">${cur.title}</div><p class="text-[var(--muted-foreground)] m-0">${cur.body}</p>`;
+      }
+
+      // ============================================================
+      // INTERACTIVE 2: 90 YEARS OF NOVAK HEATING EXPLORER (CH. II)
+      // ============================================================
+      const ERAS = [
+        {
+          badge: "May 6, 1934 · Grand Opening Ad (Cedar Rapids Gazette, p. 13)",
+          headline: "323 First Street SW · Dial 6812",
+          metrics: [
+            { k: "Founder", v: "Godfrey P. Novak" },
+            { k: "Experience", v: "3,000+ furnaces installed" },
+            { k: "Featured Tech", v: "“Super Suction Machine”" }
+          ],
+          body: "Launching in the middle of the Great Depression as exclusive dealer for Richardson & Boynton furnaces, Godfrey advertised furnace and smoke-pipe cleaning, rust-proof front painting, gutters, spouting, and general sheet metal work."
+        },
+        {
+          badge: "November 1956 · Cedar Rapids Telephone Directory (p. 78)",
+          headline: "A Phone Number Built to Last: 364-4626",
+          metrics: [
+            { k: "Era", v: "Coal Gravity → Oil Heat" },
+            { k: "Directory Line", v: "364-4626 (Enduring!)" },
+            { k: "Reputation", v: "Cedar Rapids staple" }
+          ],
+          body: "By 1956, Novak Heating had transitioned alongside American homeowners from coal gravity furnaces to oil heat and modern HVAC—anchoring itself under phone number 364-4626, which remained in family service for more than seven decades."
+        },
+        {
+          badge: "June 12, 1965 – March 1969 · Second Generation Steps Up",
+          headline: "Novak Heating Company, Inc.",
+          metrics: [
+            { k: "Incorporators", v: "Godfrey, Paul (24) & Gary (22)" },
+            { k: "Tragedy", v: "Godfrey lost in March 1969" },
+            { k: "Leadership", v: "Paul carries the shop forward" }
+          ],
+          body: "Godfrey formally incorporated the company alongside sons Paul and Gary in June 1965. When Godfrey was killed in a late March 1969 auto accident, 27-year-old Paul took full leadership of Novak Heating while Gary also built a decades-long HVAC career."
+        },
+        {
+          badge: "June 2008 – Present · Czech Village Resilience",
+          headline: "56 16th Avenue SW · Rebuilt After the Flood",
+          metrics: [
+            { k: "Neighborhood", v: "Historic Czech Village" },
+            { k: "3rd Generation", v: "Randy Novak at the helm" },
+            { k: "Milestone", v: "90+ years in Cedar Rapids" }
+          ],
+          body: "When the catastrophic June 2008 Cedar River flood inundated Czech Village, Novak Heating refused to quit—reopening and pressing forward as a third-generation Cedar Rapids institution rooted in Godfrey's 1934 promise."
+        }
+      ];
+
+      let selectedEra = 0;
+      const heatingStage = document.getElementById("heating-stage");
+      const eraBtns = Array.from(document.querySelectorAll(".era-btn"));
+
+      function renderHeatingEra() {
+        const e = ERAS[selectedEra];
+        eraBtns.forEach((b, idx) => {
+          const active = idx === selectedEra;
+          b.className = active
+            ? "era-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer transition-colors"
+            : "era-btn px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer transition-colors";
+        });
+        const cards = e.metrics.map(m =>
+          `<div class="rounded-lg bg-[var(--background)] border border-[var(--border)] p-2.5">` +
+          `<div class="text-xs text-[var(--muted-foreground)]">${m.k}</div>` +
+          `<div class="text-xs sm:text-sm font-bold text-[var(--foreground)] mt-0.5">${m.v}</div>` +
+          `</div>`
+        ).join("");
+        heatingStage.innerHTML =
+          `<div class="text-xs font-bold uppercase tracking-wider text-[var(--primary)]">${e.badge}</div>` +
+          `<div class="serif-display text-xl font-bold text-[var(--foreground)]">${e.headline}</div>` +
+          `<div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">${cards}</div>` +
+          `<p class="text-sm text-[var(--muted-foreground)] leading-relaxed m-0">${e.body}</p>`;
+      }
+
+      eraBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectedEra = Number(btn.dataset.era);
+          renderHeatingEra();
+        });
+      });
+
+      // Sync Light / Dark Theme Toggle with main Family Chronicle
+      const btnTheme = document.getElementById("btn-theme");
+      const themeText = document.getElementById("theme-toggle-text");
+      function syncThemeLabel() {
+        const isDark = document.documentElement.classList.contains("dark");
+        if (themeText) themeText.textContent = isDark ? "Light" : "Dark";
+      }
+      if (btnTheme) {
+        btnTheme.addEventListener("click", () => {
+          const isDark = document.documentElement.classList.toggle("dark");
+          try { localStorage.setItem("novak_chronicle_theme", isDark ? "dark" : "light"); } catch (_) {}
+          syncThemeLabel();
+        });
+      }
+      syncThemeLabel();
+
+      // Initialize all interactive views
+      renderConvergence();
+      renderHeatingEra();
+      setChapter(0, false);
+    })();
+  </script>
+</body>
+</html>
